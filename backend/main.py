@@ -239,6 +239,7 @@ def start_simulation(scenario: str = "DATABASE_FAILURE"):
     add_audit_log(audit)
     return state
 
-# Mount static files at root (index.html, command-center.html, nexus-core.js, etc.)
-app.mount("/", StaticFiles(directory=".", html=True), name="static")
+# Mount static files from frontend directory at root (index.html, command-center.html, nexus-core.js, etc.)
+app.mount("/", StaticFiles(directory="frontend", html=True), name="static")
+
 

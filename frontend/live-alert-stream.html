@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"error-container":"#ffdad6","primary":"#00614f","on-secondary-fixed-variant":"#41484a","on-background":"#191c1c","primary-fixed-dim":"#7bd7bd","inverse-on-surface":"#f0f1f0","on-tertiary-fixed-variant":"#004b73","error":"#ba1a1a","surface-container-low":"#f3f4f3","surface-tint":"#006b57","secondary":"#586062","tertiary-fixed-dim":"#92ccff","on-error":"#ffffff","inverse-primary":"#7bd7bd","on-surface-variant":"#3e4945","background":"#f9f9f8","outline":"#6e7a75","secondary-container":"#dae1e3","on-tertiary-fixed":"#001d31","tertiary-fixed":"#cce5ff","surface-dim":"#d9dad9","outline-variant":"#bdc9c4","surface-container":"#edeeed","on-primary-fixed":"#002019","on-tertiary":"#ffffff","secondary-fixed-dim":"#c1c8ca","primary-container":"#0d7c66","on-primary-fixed-variant":"#005141","surface":"#f9f9f8","inverse-surface":"#2e3131","tertiary-container":"#0074af","on-tertiary-container":"#e9f3ff","on-error-container":"#93000a","on-secondary-fixed":"#161d1f","secondary-fixed":"#dde4e6","surface-variant":"#e1e3e2","primary-fixed":"#97f4d9","surface-bright":"#f9f9f8","on-primary-container":"#bbffe9","on-secondary-container":"#5d6466","surface-container-highest":"#e1e3e2","on-secondary":"#ffffff","surface-container-high":"#e7e8e7","tertiary":"#005a8a","surface-container-lowest":"#ffffff","on-primary":"#ffffff","on-surface":"#191c1c"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"gutter":"16px","base":"8px","sm":"8px","lg":"24px","xl":"32px","xs":"4px","md":"16px","container-margin":"24px"},"fontFamily":{"body-md":["Inter"],"headline-md":["Inter"],"label-caps":["Inter"],"title-sm":["Inter"],"display-lg":["Inter"],"mono-code":["IBM Plex Mono"],"body-sm":["Inter"]},"fontSize":{"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"700"}],"title-sm":["18px",{"lineHeight":"24px","fontWeight":"500"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"mono-code":["13px",{"lineHeight":"18px","fontWeight":"450"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-72 bg-inverse-surface text-inverse-on-surface z-50 flex flex-col border-r border-outline-variant/10"><div class="p-md flex items-center gap-xs mb-lg"><img alt="NEXUS logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLsLFrh6SU2O_QbtdXaQJTMfkRjkowfJB8Y0iXy5_Me4Hr9lcHrc5ZFwc2leEgl4wRY1oimGrwW1yoDZMpN7aUc8ochSXBuMyVaJFAj38hjE823YNdmyOtKaZ8bfUkdZP7iYhxQun-POvGuTQPH8Woi2gBL14G5oNVC4pCLwA4Eykh5dt3507roosqnBMQKebNme3zzH9cHLBigcSjeuIPIfE971yH_VagktsZcR3s37Si6RK3NBuGZhpg"/><span class="font-headline-md text-headline-md tracking-tight text-primary-fixed">NEXUS</span></div><nav class="flex-1 px-md space-y-lg overflow-y-auto" data-active-classes="bg-primary text-on-primary rounded-lg"><div class="space-y-xs"><p class="px-md font-label-caps text-label-caps text-on-secondary-fixed-variant uppercase opacity-60">Operations</p><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="command-center" href="command-center.html"><span class="material-symbols-outlined mr-md">dashboard_customize</span>Command Center</a><a aria-current="page" class="flex items-center px-md py-sm transition-all bg-primary text-on-primary rounded-lg" data-path="live-alert-stream" href="live-alert-stream.html"><span class="material-symbols-outlined mr-md">sensors</span>Live Alert Stream</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="correlation-processing" href="correlation-processing.html"><span class="material-symbols-outlined mr-md">schema</span>Correlation Processing</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="incident-intelligence" href="incident-intelligence.html"><span class="material-symbols-outlined mr-md">psychology</span>Incident Intelligence</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="root-cause-analysis" href="root-cause-analysis.html"><span class="material-symbols-outlined mr-md">troubleshoot</span>Root Cause Analysis</a></div><div class="space-y-xs"><p class="px-md font-label-caps text-label-caps text-on-secondary-fixed-variant uppercase opacity-60">Analysis</p><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="service-topology" href="service-topology.html"><span class="material-symbols-outlined mr-md">hub</span>Service Topology</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="blast-radius" href="blast-radius.html"><span class="material-symbols-outlined mr-md">adjust</span>Blast Radius</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="incident-timeline" href="incident-timeline.html"><span class="material-symbols-outlined mr-md">history_toggle_off</span>Incident Timeline</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="noise-reduction" href="noise-reduction.html"><span class="material-symbols-outlined mr-md">filter_alt_off</span>Noise Reduction</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="incident-history" href="incident-history.html"><span class="material-symbols-outlined mr-md">history</span>Incident History</a></div><div class="space-y-xs"><p class="px-md font-label-caps text-label-caps text-on-secondary-fixed-variant uppercase opacity-60">Configuration</p><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="alert-sources" href="alert-sources.html"><span class="material-symbols-outlined mr-md">input</span>Alert Sources</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="correlation-rules" href="correlation-rules.html"><span class="material-symbols-outlined mr-md">rule</span>Correlation Rules</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="integrations" href="integrations.html"><span class="material-symbols-outlined mr-md">integration_instructions</span>Integrations</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="team-settings" href="team-settings.html"><span class="material-symbols-outlined mr-md">settings</span>Team & Settings</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="audit-log" href="audit-log.html"><span class="material-symbols-outlined mr-md">receipt_long</span>Audit Log</a></div></nav></aside><div class="pl-72 w-full"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/80 backdrop-blur-xl border-b border-outline-variant z-40 flex items-center justify-between px-lg"><div class="flex items-center gap-md font-body-sm text-body-sm text-on-surface-variant"><span class="opacity-60">Operations</span><span class="material-symbols-outlined text-[14px]">chevron_right</span><span class="font-medium text-primary">Live Alert Stream</span></div><div class="flex-1 max-w-xl mx-lg relative"><span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-outline">search</span><input class="w-full bg-surface-container-low border border-outline-variant rounded px-xl py-xs font-mono-code text-mono-code focus:outline-none focus:border-primary" placeholder="Search nodes, incidents, traces..." type="text"/></div><div class="flex items-center gap-md"><div class="flex items-center gap-xs px-sm py-xs bg-surface-container-high rounded-full"><div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div><span class="font-label-caps text-label-caps">System Active</span></div><button onclick="window.location.href='correlation-processing.html';" class="bg-primary text-on-primary px-md py-xs rounded font-label-caps text-label-caps hover:bg-primary-container hover:text-on-primary-container transition-colors">Run Incident Simulation</button><img alt="SRE Avatar" class="w-8 h-8 rounded-full border border-outline-variant" src="https://lh3.googleusercontent.com/aida/AP1WRLvyXmtgn0xIK1OjFFJWVX1rCTNDQHB-rHySWcv_gv7llRRf3Q21uk0gtyMUc1EiEm91pBFHcRRV37ycN5nHUC9MdCLObwv79ETqkpk7dT0U5XS3jueXZKeeWFHcvFuvKWPnSfmoPPcjbpOJz0R3lYi8-Kh7YpgBmIsTVHUZXcwRGnc388wt0aODcQ195HAaTq6aQhIEYa9TklflMUy6wzWx_kMUHU2dSZbIjYxAR8K1IrxUUzvvdJH45A"/></div></header><main class="relative pt-16 min-h-screen bg-surface"><div class="flex flex-col w-full h-[calc(100vh-64px)] overflow-hidden font-body-md text-body-md text-on-surface bg-surface relative">
+<div class="flex-shrink-0 px-lg py-md flex items-center justify-between border-b border-outline-variant/20 bg-surface">
+<div class="flex items-center gap-lg">
+<div class="flex flex-col">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-xs flex items-center gap-sm">
+          Live Alert Stream
+          <div class="flex items-center gap-xs px-sm py-xs bg-error-container/20 rounded-full">
+<div class="w-2 h-2 rounded-full bg-error animate-pulse"></div>
+<span class="font-label-caps text-label-caps text-error">142/min</span>
+</div>
+</h1>
+<div class="flex gap-md font-mono-code text-mono-code text-on-surface-variant/70">
+<span>Ingestion: <span class="text-primary">Healthy</span></span>
+<span class="text-outline-variant/30">|</span>
+<span>Buffer: <span class="text-on-surface">12%</span></span>
+<span class="text-outline-variant/30">|</span>
+<span>Lag: <span class="text-on-surface">14ms</span></span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-sm">
+<div class="flex bg-surface-container rounded p-xs mr-md">
+<button class="px-md py-xs rounded bg-surface text-on-surface font-label-caps text-label-caps shadow-sm">All</button>
+<button class="px-md py-xs rounded text-on-surface-variant hover:text-on-surface font-label-caps text-label-caps transition-colors">Critical (12)</button>
+<button class="px-md py-xs rounded text-on-surface-variant hover:text-on-surface font-label-caps text-label-caps transition-colors">Correlated (89)</button>
+<button class="px-md py-xs rounded text-on-surface-variant hover:text-on-surface font-label-caps text-label-caps transition-colors">Suppressed</button>
+</div>
+<button aria-label="Filter" class="p-sm text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+</button>
+<button aria-label="Pause Stream" class="p-sm text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">pause</span>
+</button>
+<button aria-label="Settings" class="p-sm text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+</button>
+</div>
+</div>
+<div class="flex-1 flex overflow-hidden">
+<div class="flex-1 overflow-y-auto">
+<table class="w-full text-left border-collapse">
+<thead class="sticky top-0 bg-surface z-10">
+<tr class="border-b border-outline-variant/20">
+<th class="py-sm px-md font-label-caps text-label-caps text-on-surface-variant/70 w-12"></th>
+<th class="py-sm px-md font-label-caps text-label-caps text-on-surface-variant/70 w-32 whitespace-nowrap">Time</th>
+<th class="py-sm px-md font-label-caps text-label-caps text-on-surface-variant/70 w-24">Sev</th>
+<th class="py-sm px-md font-label-caps text-label-caps text-on-surface-variant/70">Service</th>
+<th class="py-sm px-md font-label-caps text-label-caps text-on-surface-variant/70 w-32">Instance</th>
+<th class="py-sm px-md font-label-caps text-label-caps text-on-surface-variant/70 w-32">Source</th>
+<th class="py-sm px-md font-label-caps text-label-caps text-on-surface-variant/70 w-24 text-right">Lat/Err</th>
+<th class="py-sm px-md font-label-caps text-label-caps text-on-surface-variant/70 w-32">Correlation ID</th>
+<th class="py-sm px-md font-label-caps text-label-caps text-on-surface-variant/70 w-24">Status</th>
+</tr>
+</thead>
+<tbody class="font-mono-code text-mono-code" id="alert-table-body">
+<tr class="group border-b border-outline-variant/10 hover:bg-surface-container-low transition-colors cursor-pointer bg-error-container/5" onclick="toggleDrawer(true)">
+<td class="py-xs px-md">
+<span class="material-symbols-outlined text-error text-[16px]">priority_high</span>
+</td>
+<td class="py-xs px-md whitespace-nowrap text-on-surface-variant">14:22:01.405</td>
+<td class="py-xs px-md">
+<span class="px-sm py-xs bg-error text-on-error rounded text-[10px] uppercase font-bold tracking-wider">SEV-1</span>
+</td>
+<td class="py-xs px-md font-medium text-on-surface">checkout-api</td>
+<td class="py-xs px-md text-on-surface-variant">i-0a1b2c3d</td>
+<td class="py-xs px-md text-on-surface-variant flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px] opacity-70">monitoring</span> Datadog
+            </td>
+<td class="py-xs px-md text-right">
+<div class="flex flex-col">
+<span class="text-error font-medium">4.2s</span>
+<span class="text-[10px] text-error opacity-80">14% err</span>
+</div>
+</td>
+<td class="py-xs px-md text-primary font-medium tracking-wide cursor-pointer hover:underline" onclick="event.stopPropagation(); window.location.href='root-cause-analysis.html';">
+              C-9482A
+            </td>
+<td class="py-xs px-md">
+<div class="flex items-center gap-xs">
+<div class="w-1.5 h-1.5 rounded-full bg-error"></div>
+<span class="text-error">Active</span>
+</div>
+</td>
+</tr>
+<tr class="group border-b border-outline-variant/10 hover:bg-surface-container-low transition-colors cursor-pointer bg-surface-container-lowest">
+<td class="py-xs px-md">
+<button class="p-xs text-on-surface-variant/50 hover:text-on-surface rounded hover:bg-surface-variant transition-colors" onclick="toggleGroup(this, event)">
+<span class="material-symbols-outlined text-[16px] transition-transform duration-200">chevron_right</span>
+</button>
+</td>
+<td class="py-xs px-md whitespace-nowrap text-on-surface-variant">14:21:58.112</td>
+<td class="py-xs px-md">
+<span class="px-sm py-xs bg-error-container text-on-error-container border border-error/20 rounded text-[10px] uppercase font-bold tracking-wider">SEV-2</span>
+</td>
+<td class="py-xs px-md font-medium text-on-surface">payment-service</td>
+<td class="py-xs px-md text-on-surface-variant">i-9f8e7d6c</td>
+<td class="py-xs px-md text-on-surface-variant flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px] opacity-70">terminal</span> Prometheus
+            </td>
+<td class="py-xs px-md text-right">
+<div class="flex flex-col">
+<span class="text-error-container font-medium">1.8s</span>
+<span class="text-[10px] text-on-surface-variant opacity-80">5% err</span>
+</div>
+</td>
+<td class="py-xs px-md text-primary font-medium tracking-wide cursor-pointer hover:underline" onclick="event.stopPropagation(); window.location.href='root-cause-analysis.html';">
+              C-9482A
+            </td>
+<td class="py-xs px-md">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px] text-primary">link</span>
+<span class="text-primary">Correlated</span>
+</div>
+</td>
+</tr>
+<tr class="hidden group border-b border-outline-variant/5 hover:bg-surface-container-low transition-colors cursor-pointer bg-surface-container-lowest/50 pl-lg">
+<td class="py-xs px-md border-l-2 border-primary"></td>
+<td class="py-xs px-md whitespace-nowrap text-on-surface-variant/70">14:21:58.114</td>
+<td class="py-xs px-md">
+<span class="px-sm py-xs bg-surface-container-highest text-on-surface-variant rounded text-[10px] uppercase font-bold tracking-wider">SEV-3</span>
+</td>
+<td class="py-xs px-md text-on-surface-variant">payment-service</td>
+<td class="py-xs px-md text-on-surface-variant/70">i-9f8e7d6c</td>
+<td class="py-xs px-md text-on-surface-variant/70">Prometheus</td>
+<td class="py-xs px-md text-right text-on-surface-variant/70">--</td>
+<td class="py-xs px-md text-primary/70">C-9482A</td>
+<td class="py-xs px-md">
+<div class="flex items-center gap-xs opacity-70">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span>Duplicate</span>
+</div>
+</td>
+</tr>
+<tr class="hidden group border-b border-outline-variant/5 hover:bg-surface-container-low transition-colors cursor-pointer bg-surface-container-lowest/50">
+<td class="py-xs px-md border-l-2 border-primary"></td>
+<td class="py-xs px-md whitespace-nowrap text-on-surface-variant/70">14:21:58.118</td>
+<td class="py-xs px-md">
+<span class="px-sm py-xs bg-surface-container-highest text-on-surface-variant rounded text-[10px] uppercase font-bold tracking-wider">SEV-3</span>
+</td>
+<td class="py-xs px-md text-on-surface-variant">payment-service</td>
+<td class="py-xs px-md text-on-surface-variant/70">i-9f8e7d6c</td>
+<td class="py-xs px-md text-on-surface-variant/70">Prometheus</td>
+<td class="py-xs px-md text-right text-on-surface-variant/70">--</td>
+<td class="py-xs px-md text-primary/70">C-9482A</td>
+<td class="py-xs px-md">
+<div class="flex items-center gap-xs opacity-70">
+<span class="material-symbols-outlined text-[14px]">volume_off</span>
+<span>Suppressed</span>
+</div>
+</td>
+</tr>
+<tr class="group border-b border-outline-variant/10 hover:bg-surface-container-low transition-colors cursor-pointer bg-surface-container-lowest">
+<td class="py-xs px-md"></td>
+<td class="py-xs px-md whitespace-nowrap text-on-surface-variant">14:21:45.002</td>
+<td class="py-xs px-md">
+<span class="px-sm py-xs bg-error-container text-on-error-container border border-error/20 rounded text-[10px] uppercase font-bold tracking-wider">SEV-2</span>
+</td>
+<td class="py-xs px-md font-medium text-on-surface">postgres-primary</td>
+<td class="py-xs px-md text-on-surface-variant">db-master-01</td>
+<td class="py-xs px-md text-on-surface-variant flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px] opacity-70">speed</span> CloudWatch
+            </td>
+<td class="py-xs px-md text-right">
+<div class="flex flex-col">
+<span class="text-on-surface-variant">12ms</span>
+<span class="text-[10px] text-on-surface-variant opacity-80">0.1% err</span>
+</div>
+</td>
+<td class="py-xs px-md text-primary font-medium tracking-wide cursor-pointer hover:underline" onclick="event.stopPropagation(); window.location.href='root-cause-analysis.html';">
+              C-9482A
+            </td>
+<td class="py-xs px-md">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px] text-primary">link</span>
+<span class="text-primary">Correlated</span>
+</div>
+</td>
+</tr>
+<tr class="group border-b border-outline-variant/10 hover:bg-surface-container-low transition-colors cursor-pointer bg-surface">
+<td class="py-xs px-md"></td>
+<td class="py-xs px-md whitespace-nowrap text-on-surface-variant">14:20:12.884</td>
+<td class="py-xs px-md">
+<span class="px-sm py-xs bg-tertiary-container text-on-tertiary-container rounded text-[10px] uppercase font-bold tracking-wider">SEV-4</span>
+</td>
+<td class="py-xs px-md font-medium text-on-surface">order-service</td>
+<td class="py-xs px-md text-on-surface-variant">i-4x5y6z7w</td>
+<td class="py-xs px-md text-on-surface-variant flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px] opacity-70">terminal</span> Prometheus
+            </td>
+<td class="py-xs px-md text-right">
+<div class="flex flex-col">
+<span class="text-on-surface-variant">240ms</span>
+<span class="text-[10px] text-on-surface-variant opacity-80">0% err</span>
+</div>
+</td>
+<td class="py-xs px-md text-on-surface-variant/50">
+              --
+            </td>
+<td class="py-xs px-md">
+<div class="flex items-center gap-xs">
+<div class="w-1.5 h-1.5 rounded-full bg-on-surface-variant/30"></div>
+<span class="text-on-surface-variant">New</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="w-[480px] bg-surface-container-lowest border-l border-outline-variant/20 flex flex-col transform transition-transform duration-300 translate-x-full absolute right-0 top-[89px] bottom-0 z-20 shadow-[-8px_0_24px_rgba(0,0,0,0.05)]" id="evidence-drawer">
+<div class="p-md border-b border-outline-variant/20 flex items-center justify-between bg-surface-container-low">
+<div class="flex items-center gap-sm">
+<span class="px-sm py-xs bg-error text-on-error rounded text-[10px] uppercase font-bold tracking-wider font-mono-code">SEV-1</span>
+<h2 class="font-title-sm text-title-sm text-on-surface truncate">High Latency on checkout-api</h2>
+</div>
+<button class="p-xs text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-variant transition-colors" onclick="toggleDrawer(false)">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex-1 overflow-y-auto p-md space-y-lg">
+<div class="bg-surface-container-low rounded-lg p-md border border-outline-variant/20">
+<p class="font-mono-code text-mono-code text-on-surface break-words">
+            CRITICAL: checkout-api latency (p99) has exceeded 4000ms for 3 consecutive intervals. Downstream payment-service timeouts observed.
+          </p>
+</div>
+<div class="space-y-sm">
+<h3 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Metadata</h3>
+<div class="grid grid-cols-2 gap-y-sm gap-x-md font-mono-code text-[12px] leading-relaxed">
+<div class="text-on-surface-variant">Arrival Time</div>
+<div class="text-on-surface text-right">2023-10-27T14:22:01.405Z</div>
+<div class="text-on-surface-variant">Host</div>
+<div class="text-on-surface text-right truncate">ip-10-0-12-44.us-east-1.compute.internal</div>
+<div class="text-on-surface-variant">Region</div>
+<div class="text-on-surface text-right">us-east-1a</div>
+<div class="text-on-surface-variant">Trace ID</div>
+<div class="text-primary text-right hover:underline cursor-pointer truncate">a8f9c2e4b6d1730f</div>
+<div class="text-on-surface-variant">Fingerprint</div>
+<div class="text-on-surface text-right truncate">f9823abce847291a</div>
+<div class="text-on-surface-variant">Dedup Status</div>
+<div class="text-on-surface text-right">Unique (Count: 1)</div>
+</div>
+</div>
+<div class="space-y-sm">
+<h3 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Labels</h3>
+<div class="flex flex-wrap gap-xs font-mono-code text-[11px]">
+<span class="px-sm py-xs bg-surface-variant text-on-surface-variant rounded border border-outline-variant/30">env:production</span>
+<span class="px-sm py-xs bg-surface-variant text-on-surface-variant rounded border border-outline-variant/30">team:checkout</span>
+<span class="px-sm py-xs bg-surface-variant text-on-surface-variant rounded border border-outline-variant/30">service:checkout-api</span>
+<span class="px-sm py-xs bg-surface-variant text-on-surface-variant rounded border border-outline-variant/30">monitor_type:apm</span>
+<span class="px-sm py-xs bg-surface-variant text-on-surface-variant rounded border border-outline-variant/30">customer_impact:high</span>
+</div>
+</div>
+<div class="space-y-sm">
+<h3 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Correlation Context</h3>
+<div class="p-md border border-primary/20 bg-primary/5 rounded-lg">
+<div class="flex items-center justify-between mb-sm">
+<span class="font-mono-code text-mono-code text-primary font-medium">C-9482A</span>
+<span class="text-[12px] text-on-surface-variant">3 Services Affected</span>
+</div>
+<div class="flex items-center gap-sm mb-md">
+<div class="h-1 flex-1 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[85%]"></div>
+</div>
+<span class="font-mono-code text-[11px] text-primary">85% Strength</span>
+</div>
+<button onclick="window.location.href='root-cause-analysis.html';" class="w-full py-xs bg-primary text-on-primary rounded font-label-caps text-label-caps hover:bg-primary/90 transition-colors">
+              Analyze Root Cause
+            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function toggleDrawer(show) {
+    const drawer = document.getElementById('evidence-drawer');
+    if (show) {
+      drawer.classList.remove('translate-x-full');
+    } else {
+      drawer.classList.add('translate-x-full');
+    }
+  }
+
+  function toggleGroup(button, event) {
+    event.stopPropagation();
+    const icon = button.querySelector('.material-symbols-outlined');
+    const tr = button.closest('tr');
+    
+    
+    let nextTr = tr.nextElementSibling;
+    let isExpanded = icon.classList.contains('rotate-90');
+    
+    if (isExpanded) {
+      icon.classList.remove('rotate-90');
+      while (nextTr && nextTr.classList.contains('hidden') === false && nextTr.classList.contains('pl-lg')) {
+        nextTr.classList.add('hidden');
+        nextTr = nextTr.nextElementSibling;
+      }
+    } else {
+      icon.classList.add('rotate-90');
+      while (nextTr && nextTr.classList.contains('pl-lg')) {
+        nextTr.classList.remove('hidden');
+        nextTr = nextTr.nextElementSibling;
+      }
+    }
+  }
+  
+  
+  setTimeout(() => {
+    toggleDrawer(true);
+  }, 500);
+</script></main></div></body></html>
