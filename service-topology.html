@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"error-container":"#ffdad6","primary":"#00614f","on-secondary-fixed-variant":"#41484a","on-background":"#191c1c","primary-fixed-dim":"#7bd7bd","inverse-on-surface":"#f0f1f0","on-tertiary-fixed-variant":"#004b73","error":"#ba1a1a","surface-container-low":"#f3f4f3","surface-tint":"#006b57","secondary":"#586062","tertiary-fixed-dim":"#92ccff","on-error":"#ffffff","inverse-primary":"#7bd7bd","on-surface-variant":"#3e4945","background":"#f9f9f8","outline":"#6e7a75","secondary-container":"#dae1e3","on-tertiary-fixed":"#001d31","tertiary-fixed":"#cce5ff","surface-dim":"#d9dad9","outline-variant":"#bdc9c4","surface-container":"#edeeed","on-primary-fixed":"#002019","on-tertiary":"#ffffff","secondary-fixed-dim":"#c1c8ca","primary-container":"#0d7c66","on-primary-fixed-variant":"#005141","surface":"#f9f9f8","inverse-surface":"#2e3131","tertiary-container":"#0074af","on-tertiary-container":"#e9f3ff","on-error-container":"#93000a","on-secondary-fixed":"#161d1f","secondary-fixed":"#dde4e6","surface-variant":"#e1e3e2","primary-fixed":"#97f4d9","surface-bright":"#f9f9f8","on-primary-container":"#bbffe9","on-secondary-container":"#5d6466","surface-container-highest":"#e1e3e2","on-secondary":"#ffffff","surface-container-high":"#e7e8e7","tertiary":"#005a8a","surface-container-lowest":"#ffffff","on-primary":"#ffffff","on-surface":"#191c1c"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"gutter":"16px","base":"8px","sm":"8px","lg":"24px","xl":"32px","xs":"4px","md":"16px","container-margin":"24px"},"fontFamily":{"body-md":["Inter"],"headline-md":["Inter"],"label-caps":["Inter"],"title-sm":["Inter"],"display-lg":["Inter"],"mono-code":["IBM Plex Mono"],"body-sm":["Inter"]},"fontSize":{"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"700"}],"title-sm":["18px",{"lineHeight":"24px","fontWeight":"500"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"mono-code":["13px",{"lineHeight":"18px","fontWeight":"450"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-72 bg-inverse-surface text-inverse-on-surface z-50 flex flex-col border-r border-outline-variant/10"><div class="p-md flex items-center gap-xs mb-lg"><img alt="NEXUS logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLsLFrh6SU2O_QbtdXaQJTMfkRjkowfJB8Y0iXy5_Me4Hr9lcHrc5ZFwc2leEgl4wRY1oimGrwW1yoDZMpN7aUc8ochSXBuMyVaJFAj38hjE823YNdmyOtKaZ8bfUkdZP7iYhxQun-POvGuTQPH8Woi2gBL14G5oNVC4pCLwA4Eykh5dt3507roosqnBMQKebNme3zzH9cHLBigcSjeuIPIfE971yH_VagktsZcR3s37Si6RK3NBuGZhpg"/><span class="font-headline-md text-headline-md tracking-tight text-primary-fixed">NEXUS</span></div><nav class="flex-1 px-md space-y-lg overflow-y-auto" data-active-classes="bg-primary text-on-primary rounded-lg"><div class="space-y-xs"><p class="px-md font-label-caps text-label-caps text-on-secondary-fixed-variant uppercase opacity-60">Operations</p><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="command-center" href="command-center.html"><span class="material-symbols-outlined mr-md">dashboard_customize</span>Command Center</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="live-alert-stream" href="live-alert-stream.html"><span class="material-symbols-outlined mr-md">sensors</span>Live Alert Stream</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="correlation-processing" href="correlation-processing.html"><span class="material-symbols-outlined mr-md">schema</span>Correlation Processing</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="incident-intelligence" href="incident-intelligence.html"><span class="material-symbols-outlined mr-md">psychology</span>Incident Intelligence</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="root-cause-analysis" href="root-cause-analysis.html"><span class="material-symbols-outlined mr-md">troubleshoot</span>Root Cause Analysis</a></div><div class="space-y-xs"><p class="px-md font-label-caps text-label-caps text-on-secondary-fixed-variant uppercase opacity-60">Analysis</p><a aria-current="page" class="flex items-center px-md py-sm transition-all bg-primary text-on-primary rounded-lg" data-path="service-topology" href="service-topology.html"><span class="material-symbols-outlined mr-md">hub</span>Service Topology</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="blast-radius" href="blast-radius.html"><span class="material-symbols-outlined mr-md">adjust</span>Blast Radius</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="incident-timeline" href="incident-timeline.html"><span class="material-symbols-outlined mr-md">history_toggle_off</span>Incident Timeline</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="noise-reduction" href="noise-reduction.html"><span class="material-symbols-outlined mr-md">filter_alt_off</span>Noise Reduction</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="incident-history" href="incident-history.html"><span class="material-symbols-outlined mr-md">history</span>Incident History</a></div><div class="space-y-xs"><p class="px-md font-label-caps text-label-caps text-on-secondary-fixed-variant uppercase opacity-60">Configuration</p><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="alert-sources" href="alert-sources.html"><span class="material-symbols-outlined mr-md">input</span>Alert Sources</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="correlation-rules" href="correlation-rules.html"><span class="material-symbols-outlined mr-md">rule</span>Correlation Rules</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="integrations" href="integrations.html"><span class="material-symbols-outlined mr-md">integration_instructions</span>Integrations</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="team-settings" href="team-settings.html"><span class="material-symbols-outlined mr-md">settings</span>Team & Settings</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="audit-log" href="audit-log.html"><span class="material-symbols-outlined mr-md">receipt_long</span>Audit Log</a></div></nav></aside><div class="pl-72 w-full"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/80 backdrop-blur-xl border-b border-outline-variant z-40 flex items-center justify-between px-lg"><div class="flex items-center gap-md font-body-sm text-body-sm text-on-surface-variant"><span class="opacity-60">Operations</span><span class="material-symbols-outlined text-[14px]">chevron_right</span><span class="font-medium text-primary">Service Topology</span></div><div class="flex-1 max-w-xl mx-lg relative"><span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-outline">search</span><input class="w-full bg-surface-container-low border border-outline-variant rounded px-xl py-xs font-mono-code text-mono-code focus:outline-none focus:border-primary" placeholder="Search nodes, incidents, traces..." type="text"/></div><div class="flex items-center gap-md"><div class="flex items-center gap-xs px-sm py-xs bg-surface-container-high rounded-full"><div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div><span class="font-label-caps text-label-caps">System Active</span></div><button onclick="window.location.href='correlation-processing.html';" class="bg-primary text-on-primary px-md py-xs rounded font-label-caps text-label-caps hover:bg-primary-container hover:text-on-primary-container transition-colors">Run Incident Simulation</button><img alt="SRE Avatar" class="w-8 h-8 rounded-full border border-outline-variant" src="https://lh3.googleusercontent.com/aida/AP1WRLvyXmtgn0xIK1OjFFJWVX1rCTNDQHB-rHySWcv_gv7llRRf3Q21uk0gtyMUc1EiEm91pBFHcRRV37ycN5nHUC9MdCLObwv79ETqkpk7dT0U5XS3jueXZKeeWFHcvFuvKWPnSfmoPPcjbpOJz0R3lYi8-Kh7YpgBmIsTVHUZXcwRGnc388wt0aODcQ195HAaTq6aQhIEYa9TklflMUy6wzWx_kMUHU2dSZbIjYxAR8K1IrxUUzvvdJH45A"/></div></header><main class="relative pt-16 min-h-screen bg-surface"><div class="flex flex-col w-full h-[calc(100vh-64px)] overflow-hidden relative">
+<!-- Top Control Bar -->
+<div class="absolute top-lg left-lg right-lg z-20 flex justify-between items-start pointer-events-none">
+<!-- Left Controls: Graph Actions -->
+<div class="flex flex-col gap-base pointer-events-auto">
+<div class="bg-surface/90 backdrop-blur shadow-md rounded-xl p-xs flex gap-xs">
+<button class="w-10 h-10 flex items-center justify-center rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors group relative" title="Zoom In">
+<span class="material-symbols-outlined text-[20px]">zoom_in</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors group relative" title="Zoom Out">
+<span class="material-symbols-outlined text-[20px]">zoom_out</span>
+</button>
+<div class="w-[1px] h-6 bg-outline-variant/30 my-auto mx-xs"></div>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors group relative" title="Fit to Screen">
+<span class="material-symbols-outlined text-[20px]">fit_screen</span>
+</button>
+</div>
+<div class="bg-surface/90 backdrop-blur shadow-md rounded-xl p-sm flex flex-col gap-xs mt-sm w-48">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-xs ml-xs">Investigation</span>
+<button onclick="window.location.href='root-cause-analysis.html';" class="flex items-center gap-sm px-sm py-xs rounded-lg text-body-md text-on-surface hover:bg-surface-container-high transition-colors w-full text-left">
+<span class="material-symbols-outlined text-primary text-[18px]">psychology</span>
+          Find Root Cause
+        </button>
+<button onclick="window.location.href='incident-timeline.html';" class="flex items-center gap-sm px-sm py-xs rounded-lg text-body-md text-on-surface hover:bg-surface-container-high transition-colors w-full text-left">
+<span class="material-symbols-outlined text-tertiary-container text-[18px]">history_toggle_off</span>
+          Replay Propagation
+        </button>
+<button onclick="window.location.href='blast-radius.html';" class="flex items-center gap-sm px-sm py-xs rounded-lg text-body-md text-on-surface hover:bg-surface-container-high transition-colors w-full text-left">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">fact_check</span>
+          Show Blast Radius
+        </button>
+</div>
+</div>
+<!-- Right: Selected Node / Time Range -->
+<div class="pointer-events-auto flex flex-col items-end gap-base mr-80 transition-all duration-300" id="top-right-controls">
+<div class="bg-surface/90 backdrop-blur shadow-md rounded-full px-md py-sm flex items-center gap-md">
+<div class="flex items-center gap-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span class="font-mono-code text-mono-code">Last 15m</span>
+</div>
+<div class="w-[1px] h-4 bg-outline-variant/50"></div>
+<div class="flex items-center gap-sm cursor-pointer" onclick="window.location.href='root-cause-analysis.html';">
+<div class="w-2 h-2 rounded-full bg-error animate-pulse"></div>
+<span class="font-label-caps text-label-caps text-error">Active Incident #INC-001</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Graph Area (SVG Interactive Canvas) -->
+<div class="flex-1 w-full h-full bg-surface-container-lowest relative overflow-hidden" id="graph-container">
+<!-- Grid Background -->
+<div class="absolute inset-0 opacity-[0.03] pointer-events-none" style="background-image: radial-gradient(circle at 2px 2px, #000 1px, transparent 0); background-size: 32px 32px;"></div>
+<svg class="w-full h-full absolute inset-0" id="topology-graph">
+<defs>
+<!-- Arrowhead for normal edges -->
+<marker id="arrow" markerheight="6" markerwidth="6" orient="auto-start-reverse" refx="28" refy="5" viewbox="0 0 10 10">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#bdc9c4"></path>
+</marker>
+<!-- Arrowhead for error edges -->
+<marker id="arrow-error" markerheight="6" markerwidth="6" orient="auto-start-reverse" refx="28" refy="5" viewbox="0 0 10 10">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#ba1a1a"></path>
+</marker>
+<!-- Arrowhead for active/primary edges -->
+<marker id="arrow-active" markerheight="6" markerwidth="6" orient="auto-start-reverse" refx="28" refy="5" viewbox="0 0 10 10">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#00614f"></path>
+</marker>
+<!-- Drop Shadow for Nodes -->
+<filter height="140%" id="node-shadow" width="140%" x="-20%" y="-20%">
+<fedropshadow dx="0" dy="4" flood-color="#000000" flood-opacity="0.05" stddeviation="6"></fedropshadow>
+</filter>
+<!-- Gradient for Error Animation -->
+<lineargradient id="error-gradient" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#ba1a1a" stop-opacity="1"></stop>
+<stop offset="50%" stop-color="#ffdad6" stop-opacity="0.5"></stop>
+<stop offset="100%" stop-color="#ba1a1a" stop-opacity="1"></stop>
+</lineargradient>
+</defs>
+<!-- Edges Layer -->
+<g class="transition-all duration-300" id="edges">
+<!-- api-gateway -> checkout-api -->
+<path class="hover:stroke-primary hover:stroke-[3px] transition-all cursor-pointer" d="M 250 150 C 350 150, 450 250, 550 250" fill="none" marker-end="url(#arrow)" stroke="#bdc9c4" stroke-width="2"></path>
+<!-- checkout-api -> order-service -->
+<path class="hover:stroke-primary hover:stroke-[3px] transition-all cursor-pointer" d="M 550 250 C 650 250, 750 350, 850 350" fill="none" marker-end="url(#arrow)" stroke="#bdc9c4" stroke-width="2"></path>
+<!-- checkout-api -> payment-service -->
+<path class="cursor-pointer" d="M 550 250 C 650 250, 750 150, 850 150" fill="none" marker-end="url(#arrow-error)" stroke="#ba1a1a" stroke-width="2.5">
+<animate attributename="stroke-dasharray" dur="2s" repeatcount="indefinite" values="5,5;15,5;5,5"></animate>
+<animate attributename="stroke-dashoffset" dur="1s" repeatcount="indefinite" values="0;20"></animate>
+</path>
+<!-- payment-service -> postgres-primary (ROOT CAUSE) -->
+<path class="cursor-pointer" d="M 850 150 C 950 150, 1050 250, 1150 250" fill="none" marker-end="url(#arrow-error)" stroke="#ba1a1a" stroke-width="3">
+<animate attributename="stroke-dasharray" dur="0.5s" repeatcount="indefinite" values="10,5"></animate>
+<animate attributename="stroke-dashoffset" dur="0.5s" repeatcount="indefinite" values="0;-15"></animate>
+</path>
+</g>
+<!-- Nodes Layer -->
+<g id="nodes">
+<!-- Node 1: api-gateway -->
+<g class="cursor-pointer group" onclick="selectNode('api-gateway')" transform="translate(250, 150)">
+<circle class="group-hover:stroke-primary transition-colors" fill="#ffffff" filter="url(#node-shadow)" r="24" stroke="#bdc9c4" stroke-width="2"></circle>
+<text fill="#3e4945" font-family="Material Symbols Outlined" font-size="20" text-anchor="middle" x="0" y="4">api</text>
+<text class="font-body-sm text-body-sm fill-on-surface font-medium" text-anchor="middle" x="0" y="40">api-gateway</text>
+<circle cx="16" cy="-16" fill="#00614f" r="6" stroke="#ffffff" stroke-width="2"></circle>
+</g>
+<!-- Node 2: checkout-api -->
+<g class="cursor-pointer group" onclick="selectNode('checkout-api')" transform="translate(550, 250)">
+<circle class="group-hover:stroke-primary transition-colors" fill="#ffffff" filter="url(#node-shadow)" r="24" stroke="#bdc9c4" stroke-width="2"></circle>
+<text fill="#3e4945" font-family="Material Symbols Outlined" font-size="20" text-anchor="middle" x="0" y="4">shopping_cart</text>
+<text class="font-body-sm text-body-sm fill-on-surface font-medium" text-anchor="middle" x="0" y="40">checkout-api</text>
+<rect fill="#e1e3e2" height="4" rx="2" width="48" x="-24" y="48"></rect>
+<rect fill="#ba1a1a" height="4" rx="2" width="16" x="-24" y="48"></rect>
+<circle cx="16" cy="-16" fill="#00614f" r="6" stroke="#ffffff" stroke-width="2"></circle>
+</g>
+<!-- Node 3: order-service -->
+<g class="cursor-pointer group" onclick="selectNode('order-service')" transform="translate(850, 350)">
+<circle class="group-hover:stroke-primary transition-colors" fill="#ffffff" filter="url(#node-shadow)" r="24" stroke="#bdc9c4" stroke-width="2"></circle>
+<text fill="#3e4945" font-family="Material Symbols Outlined" font-size="20" text-anchor="middle" x="0" y="4">receipt_long</text>
+<text class="font-body-sm text-body-sm fill-on-surface font-medium" text-anchor="middle" x="0" y="40">order-service</text>
+<circle cx="16" cy="-16" fill="#00614f" r="6" stroke="#ffffff" stroke-width="2"></circle>
+</g>
+<!-- Node 4: payment-service -->
+<g class="cursor-pointer group" onclick="selectNode('payment-service')" transform="translate(850, 150)">
+<circle fill="#ffffff" filter="url(#node-shadow)" r="24" stroke="#ba1a1a" stroke-width="2.5"></circle>
+<text fill="#ba1a1a" font-family="Material Symbols Outlined" font-size="20" text-anchor="middle" x="0" y="4">payments</text>
+<text class="font-body-sm text-body-sm fill-error font-medium" text-anchor="middle" x="0" y="40">payment-service</text>
+<text class="font-mono-code text-[10px] fill-error opacity-80" text-anchor="middle" x="0" y="56">504 Gateway Timeout</text>
+<circle class="animate-pulse" cx="16" cy="-16" fill="#ba1a1a" r="8" stroke="#ffffff" stroke-width="2"></circle>
+<text class="font-label-caps text-[8px] fill-on-error font-bold" text-anchor="middle" x="16" y="-12.5">3</text>
+</g>
+<!-- Node 5: postgres-primary (ROOT CAUSE) -->
+<g class="cursor-pointer group" onclick="selectNode('postgres-primary')" transform="translate(1150, 250)">
+<!-- Ripple Effect -->
+<circle fill="none" opacity="0" r="32" stroke="#ba1a1a" stroke-width="1">
+<animate attributename="r" dur="2s" repeatcount="indefinite" values="24; 60"></animate>
+<animate attributename="opacity" dur="2s" repeatcount="indefinite" values="0.8; 0"></animate>
+</circle>
+<circle fill="none" opacity="0" r="24" stroke="#ba1a1a" stroke-width="1">
+<animate attributename="r" begin="1s" dur="2s" repeatcount="indefinite" values="24; 45"></animate>
+<animate attributename="opacity" begin="1s" dur="2s" repeatcount="indefinite" values="0.6; 0"></animate>
+</circle>
+<circle fill="#ffdad6" filter="url(#node-shadow)" r="28" stroke="#ba1a1a" stroke-width="3"></circle>
+<text fill="#ba1a1a" font-family="Material Symbols Outlined" font-size="24" style="font-variation-settings: 'FILL' 1;" text-anchor="middle" x="0" y="5">database</text>
+<text class="font-body-sm text-body-sm fill-error font-bold" text-anchor="middle" x="0" y="44">postgres-primary</text>
+<!-- Root Cause Label -->
+<g transform="translate(0, -42)">
+<rect fill="#ba1a1a" height="24" rx="4" width="84" x="-42" y="-12"></rect>
+<text class="font-label-caps text-[10px] fill-on-error uppercase tracking-wider font-bold" text-anchor="middle" x="0" y="3">Root Cause</text>
+</g>
+<circle cx="20" cy="-20" fill="#ba1a1a" r="8" stroke="#ffffff" stroke-width="2"></circle>
+<text class="font-label-caps text-[8px] fill-on-error font-bold" text-anchor="middle" x="20" y="-16.5">!</text>
+</g>
+</g>
+</svg>
+</div>
+<!-- Right Drawer: Node Inspector (Fixed, 320px) -->
+<div class="absolute top-0 right-0 h-full w-80 bg-surface/95 backdrop-blur-xl shadow-xl transform transition-transform duration-300 translate-x-0 z-30 flex flex-col" id="node-inspector">
+<!-- Drawer Header -->
+<div class="px-lg py-md flex items-center justify-between">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-[20px] text-error" style="font-variation-settings: 'FILL' 1;">database</span>
+<h2 class="font-title-sm text-title-sm text-on-surface" id="inspector-title">postgres-primary</h2>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface transition-colors" onclick="toggleDrawer()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto px-lg pb-xl space-y-xl">
+<!-- Status Banner -->
+<div class="bg-error-container text-on-error-container rounded-xl p-md flex items-start gap-md">
+<span class="material-symbols-outlined mt-xs">warning</span>
+<div>
+<p class="font-title-sm text-title-sm mb-xs">Critical Resource Exhaustion</p>
+<p class="font-body-md text-body-md opacity-90">Connection pool maxed out. 98% CPU utilization.</p>
+</div>
+</div>
+<!-- Golden Signals -->
+<div>
+<h3 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider mb-md">Golden Signals</h3>
+<div class="grid grid-cols-2 gap-md">
+<!-- Latency -->
+<div class="bg-surface-container rounded-xl p-md flex flex-col justify-between group hover:bg-surface-container-high transition-colors cursor-pointer">
+<span class="font-body-sm text-body-sm text-on-surface-variant mb-xs">Latency (p99)</span>
+<div class="flex items-end justify-between">
+<span class="font-mono-code text-[20px] leading-none font-medium text-error">4.2s</span>
+<span class="material-symbols-outlined text-error text-[16px]">trending_up</span>
+</div>
+<!-- Sparkline placeholder -->
+<svg class="w-full h-8 mt-md opacity-70" viewbox="0 0 100 30">
+<path d="M0 25 L20 20 L40 22 L60 15 L80 5 L100 2" fill="none" stroke="#ba1a1a" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+</svg>
+</div>
+<!-- Error Rate -->
+<div class="bg-surface-container rounded-xl p-md flex flex-col justify-between group hover:bg-surface-container-high transition-colors cursor-pointer">
+<span class="font-body-sm text-body-sm text-on-surface-variant mb-xs">Error Rate</span>
+<div class="flex items-end justify-between">
+<span class="font-mono-code text-[20px] leading-none font-medium text-error">12.4%</span>
+<span class="material-symbols-outlined text-error text-[16px]">trending_up</span>
+</div>
+<!-- Sparkline placeholder -->
+<svg class="w-full h-8 mt-md opacity-70" viewbox="0 0 100 30">
+<path d="M0 28 L20 28 L40 25 L60 20 L80 10 L100 5" fill="none" stroke="#ba1a1a" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+</svg>
+</div>
+<!-- Traffic -->
+<div class="bg-surface-container rounded-xl p-md flex flex-col justify-between group hover:bg-surface-container-high transition-colors cursor-pointer">
+<span class="font-body-sm text-body-sm text-on-surface-variant mb-xs">Traffic</span>
+<div class="flex items-end justify-between">
+<span class="font-mono-code text-[20px] leading-none font-medium text-on-surface">1.2k</span>
+<span class="text-body-sm text-on-surface-variant">req/s</span>
+</div>
+<svg class="w-full h-8 mt-md opacity-70" viewbox="0 0 100 30">
+<path d="M0 15 L20 18 L40 12 L60 15 L80 14 L100 16" fill="none" stroke="#6e7a75" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+</svg>
+</div>
+<!-- Saturation -->
+<div class="bg-surface-container rounded-xl p-md flex flex-col justify-between group hover:bg-surface-container-high transition-colors cursor-pointer">
+<span class="font-body-sm text-body-sm text-on-surface-variant mb-xs">CPU Saturation</span>
+<div class="flex items-end justify-between">
+<span class="font-mono-code text-[20px] leading-none font-medium text-error">98%</span>
+<span class="material-symbols-outlined text-error text-[16px]">warning</span>
+</div>
+<div class="w-full h-1 bg-surface-variant mt-md rounded-full overflow-hidden">
+<div class="h-full bg-error w-[98%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Active Alerts -->
+<div>
+<h3 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider mb-md flex items-center justify-between">
+            Active Alerts
+            <span class="bg-error text-on-error px-2 py-0.5 rounded-full text-[10px]">3</span>
+</h3>
+<div class="space-y-sm">
+<div class="bg-surface-container p-sm rounded-lg border-l-4 border-error">
+<p class="font-body-sm text-body-sm font-medium text-on-surface mb-xs">DB Connection Pool Exhausted</p>
+<div class="flex items-center gap-xs text-[11px] text-on-surface-variant font-mono-code">
+<span>Active for 4m</span>
+<span>•</span>
+<span>P1</span>
+</div>
+</div>
+<div class="bg-surface-container p-sm rounded-lg border-l-4 border-error">
+<p class="font-body-sm text-body-sm font-medium text-on-surface mb-xs">CPU > 95% for 5m</p>
+<div class="flex items-center gap-xs text-[11px] text-on-surface-variant font-mono-code">
+<span>Active for 6m</span>
+<span>•</span>
+<span>P2</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Dependencies -->
+<div>
+<h3 class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider mb-md">Dependencies</h3>
+<div class="bg-surface-container rounded-xl overflow-hidden">
+<div class="px-md py-sm flex justify-between items-center bg-surface-container-high hover:bg-surface-variant cursor-pointer transition-colors" onclick="selectNode('payment-service')">
+<div class="flex items-center gap-sm">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="font-body-sm text-body-sm">payment-service</span>
+</div>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">arrow_back</span>
+</div>
+<div class="px-md py-sm flex justify-between items-center bg-surface-container-high hover:bg-surface-variant cursor-pointer transition-colors border-t border-surface-variant" onclick="selectNode('checkout-api')">
+<div class="flex items-center gap-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-body-sm text-body-sm">checkout-api</span>
+</div>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="pt-md flex flex-col gap-sm">
+<button onclick="window.location.href='root-cause-analysis.html';" class="w-full bg-primary text-on-primary py-sm rounded-lg font-title-sm text-title-sm hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-md">
+          View RCA Diagnosis
+        </button>
+<button onclick="alert('Restart command issued to postgres-primary instance.');" class="w-full bg-transparent text-primary border border-primary py-sm rounded-lg font-title-sm text-title-sm hover:bg-primary/5 transition-colors">
+          Restart Instance
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  let isDrawerOpen = true;
+  const drawer = document.getElementById('node-inspector');
+  const topRightControls = document.getElementById('top-right-controls');
+  const inspectorTitle = document.getElementById('inspector-title');
+
+  function toggleDrawer() {
+    isDrawerOpen = !isDrawerOpen;
+    if (isDrawerOpen) {
+      drawer.classList.remove('translate-x-full');
+      topRightControls.classList.add('mr-80');
+    } else {
+      drawer.classList.add('translate-x-full');
+      topRightControls.classList.remove('mr-80');
+    }
+  }
+
+  function selectNode(nodeId) {
+    if (!isDrawerOpen) {
+      toggleDrawer();
+    }
+    
+    // Update drawer content based on node
+    inspectorTitle.textContent = nodeId;
+    console.log('Selected node:', nodeId);
+  }
+</script></main></div></body></html>

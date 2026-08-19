@@ -1,0 +1,516 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<style>
+@layer base {
+    html,body { margin:0; padding:0; }
+    body { overscroll-behavior:none; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    main>:first-child { margin-top:0!important; }
+    main>:last-child { margin-bottom:0!important; }
+}
+::-webkit-scrollbar { display:none; }
+.material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20; }
+
+.text-glow {
+    text-shadow: 0 0 60px rgba(13, 124, 102, 0.4), 0 0 20px rgba(13, 124, 102, 0.2);
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    opacity: 0;
+}
+.animate-fade-in {
+    animation: fadeIn 1.5s ease-out forwards;
+    opacity: 0;
+}
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-primary-fixed":"#002019","primary-fixed-dim":"#7bd7bd","on-secondary-fixed":"#161d1f","outline-variant":"#bdc9c4","secondary-container":"#dae1e3","on-secondary-container":"#5d6466","error":"#ba1a1a","surface-bright":"#f9f9f8","inverse-on-surface":"#f0f1f0","error-container":"#ffdad6","secondary-fixed":"#dde4e6","tertiary-fixed":"#cce5ff","on-surface-variant":"#3e4945","on-error-container":"#93000a","on-background":"#191c1c","surface":"#f9f9f8","on-tertiary-container":"#e9f3ff","on-primary-fixed-variant":"#005141","tertiary-container":"#0074af","on-tertiary":"#ffffff","surface-variant":"#e1e3e2","surface-container":"#edeeed","secondary-fixed-dim":"#c1c8ca","on-secondary-fixed-variant":"#41484a","primary-container":"#0d7c66","primary-fixed":"#97f4d9","primary":"#0d7c66","secondary":"#586062","on-primary":"#ffffff","on-secondary":"#ffffff","inverse-primary":"#7bd7bd","surface-dim":"#d9dad9","on-surface":"#191c1c","outline":"#6e7a75","background":"#f9f9f8","on-tertiary-fixed":"#001d31","tertiary-fixed-dim":"#92ccff","surface-container-highest":"#e1e3e2","on-tertiary-fixed-variant":"#004b73","surface-tint":"#0d7c66","on-primary-container":"#bbffe9","inverse-surface":"#2e3131","surface-container-high":"#e7e8e7","surface-container-low":"#f3f4f3","tertiary":"#005a8a","on-error":"#ffffff","surface-container-lowest":"#ffffff"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"md":"16px","xs":"4px","gutter":"16px","sm":"8px","container-margin":"24px","lg":"24px","xl":"32px","base":"8px"},"fontFamily":{"body-sm":["Inter"],"mono-code":["IBM Plex Mono"],"label-caps":["Inter"],"body-md":["Inter"],"headline-md":["Inter"],"title-sm":["Inter"],"display-lg":["-apple-system", "BlinkMacSystemFont", "SF Pro Display", "sans-serif"]},"fontSize":{"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"mono-code":["13px",{"lineHeight":"18px","fontWeight":"450"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"title-sm":["18px",{"lineHeight":"24px","fontWeight":"500"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}]}}}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body class="bg-background font-body-md text-on-surface">
+<!-- Navigation -->
+<nav class="fixed top-0 left-0 right-0 h-20 bg-background/60 backdrop-blur-xl border-b border-outline-variant/30 z-50 flex items-center justify-between px-8 lg:px-16 transition-all duration-300">
+<div class="flex items-center gap-sm">
+<img alt="NEXUS Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZkAnD8mlYJggmOtLE-4OHDA0kJgOQ8SFc-2NWu7JBV-groIipbUD4KiT-G5PLIQPQACH8PToQTk49bRVOZlwjH8UzRV8UKjATRMEfCJSoLVLP7-DO3XnLxE50fE2pI3Gg-gjUHzcslIDJjjjoiao7e7RgRUGyhRap91gOXzcaQ5-mV8Heu7pEOygpT75CyeoYxeepRcX2ULVnxd-EU0OyFEWVJmOOpK0NlRx_UJ8J6oN-znCnvh3S"/>
+<span class="font-headline-md text-title-sm tracking-tight text-primary uppercase">Nexus</span>
+</div>
+<div class="flex items-center gap-md">
+<a class="text-body-md font-medium text-on-surface hover:text-primary transition-colors px-4 py-2" href="#">Product</a>
+<a class="text-body-md font-medium text-on-surface hover:text-primary transition-colors px-4 py-2" href="#">Solutions</a>
+<a class="text-body-md font-medium text-on-surface hover:text-primary transition-colors px-4 py-2" href="#">Pricing</a>
+<button onclick="window.location.href='login.html';" class="ml-4 px-6 py-2.5 rounded-full border border-primary/40 text-primary font-medium hover:bg-primary/5 hover:border-primary hover:shadow-[0_0_20px_rgba(13,124,102,0.2)] transition-all duration-300">
+            Sign In
+        </button>
+</div>
+</nav>
+<main class="relative bg-transparent min-h-screen">
+<!-- WebGL Background Container -->
+<canvas class="fixed inset-0 w-full h-full -z-20 pointer-events-none opacity-80" id="shader-bg"></canvas>
+<!-- Three.js Hero Container -->
+<div class="absolute top-0 left-0 w-full h-[100vh] -z-10 pointer-events-none flex items-center justify-center opacity-30" id="threejs-container-ANIMATION_14"></div>
+<div class="flex flex-col w-full bg-transparent overflow-x-hidden pb-32 pt-20">
+<!-- Hero Section -->
+<section class="relative w-full min-h-[90vh] flex flex-col justify-center items-center px-lg pt-16 overflow-hidden">
+<div class="relative z-10 max-w-5xl w-full flex flex-col items-center text-center space-y-xl mt-xl">
+<!-- System Status Chip (Subtle pre-header) -->
+<div class="animate-fade-in-up inline-flex items-center gap-sm px-md py-xs rounded-full bg-surface-container/80 backdrop-blur shadow-sm hover:shadow-md transition-shadow cursor-default mb-md border border-outline-variant/50">
+<div class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-primary"></span>
+</div>
+<span class="font-label-caps text-on-surface-variant tracking-wider">NEXUS Core Intelligent Engine v2.4</span>
+</div>
+<h1 class="animate-fade-in-up delay-100 text-[56px] leading-[64px] md:text-[80px] md:leading-[88px] font-display-lg font-bold tracking-tight text-on-surface max-w-4xl text-glow">
+                    Stop counting alerts.<br/>
+<span class="text-primary mix-blend-multiply">Start understanding failures.</span>
+</h1>
+<p class="animate-fade-in-up delay-200 text-title-sm md:text-[22px] leading-relaxed text-secondary max-w-3xl font-light">
+                    Transform alert storms into explainable incidents with causal correlation, root-cause evidence, blast-radius analysis, and safe suppression.
+                </p>
+<div class="animate-fade-in-up delay-300 flex flex-col sm:flex-row items-center gap-md pt-lg">
+<button onclick="window.location.href='login.html';" class="group relative px-8 py-4 bg-primary text-on-primary rounded-full font-title-sm overflow-hidden transition-transform hover:-translate-y-0.5 shadow-[0_8px_30px_rgba(13,124,102,0.3)] hover:shadow-[0_8px_40px_rgba(13,124,102,0.5)] flex items-center gap-sm">
+<span class="relative z-10">Get Started</span>
+<span class="material-symbols-outlined text-[20px] relative z-10 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+<div class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out"></div>
+</button>
+<button class="px-8 py-4 bg-transparent text-primary hover:bg-primary/5 rounded-full font-title-sm transition-colors flex items-center gap-sm shadow-sm hover:shadow border border-transparent hover:border-primary/20 relative group">
+<span class="material-symbols-outlined text-[20px]">play_circle</span>
+                        View Sandbox Demo
+                    </button>
+</div>
+</div>
+<!-- Sophisticated Technical Graphic -->
+<div class="animate-fade-in delay-300 relative w-full max-w-6xl mt-32 mb-16 z-10 rounded-2xl overflow-hidden shadow-2xl bg-surface/90 backdrop-blur-xl border border-outline-variant/30">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-transparent to-background z-20 pointer-events-none"></div>
+<!-- Mock Data Visualization Area -->
+<div class="h-[400px] w-full bg-surface-container-lowest/50 flex items-center justify-between p-lg relative" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAInmnyieyGGXecp9axq72FZbPn9nOwIthP2qqr2WX5DY2q9o-DCGYsw_uSDLqBwYNlG5ZguNPY-aZK8pux17Ct6dGw0YKkx3UVfrTAcYr4Y_a2zfDes7-d1BqZT_c-8tyskAYLNuxeoiIW8CwiQw2uqElhTyQh5zB6HQws274dJmfDDWYY7t5NmSq8w6ymWeoHYl5s5LgEKBpU_aTe37K4gvAVwwvcmg8sE_fy8d7BsbLFOYxeWKH4'); background-size: cover; background-position: center; mix-blend-mode: multiply;">
+<!-- SVG overlay for dynamic effect on top of placeholder -->
+<svg class="absolute inset-0 w-full h-full" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="flowGrad" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="var(--color-outline-variant)" stop-opacity="0.1"></stop>
+<stop offset="50%" stop-color="var(--color-primary)" stop-opacity="0.3"></stop>
+<stop offset="100%" stop-color="var(--color-primary)" stop-opacity="0.8"></stop>
+</lineargradient>
+</defs>
+<!-- Convergence lines -->
+<path d="M 15% 45% C 30% 45%, 40% 50%, 50% 50%" fill="none" opacity="0.4" stroke="var(--color-outline-variant)" stroke-dasharray="4 4" stroke-width="1"></path>
+<path d="M 18% 20% C 30% 20%, 45% 50%, 50% 50%" fill="none" opacity="0.3" stroke="var(--color-outline-variant)" stroke-dasharray="4 4" stroke-width="1"></path>
+<path d="M 15% 60% C 30% 60%, 40% 50%, 50% 50%" fill="none" opacity="0.4" stroke="var(--color-outline-variant)" stroke-dasharray="4 4" stroke-width="1"></path>
+<circle cx="50%" cy="50%" fill="var(--color-surface)" r="6" stroke="var(--color-outline)" stroke-width="2"></circle>
+<text fill="var(--color-on-surface-variant)" font-family="Inter" font-size="11" font-weight="700" letter-spacing="0.05em" text-anchor="middle" x="50%" y="40%">SIGNAL_GROUP_A</text>
+<path d="M 50% 50% C 65% 50%, 75% 50%, 80% 50%" fill="none" stroke="url(#flowGrad)" stroke-width="2"></path>
+<circle class="animate-pulse" cx="80%" cy="50%" fill="var(--color-primary-container)" r="12" stroke="var(--color-primary)" stroke-width="2"></circle>
+<circle cx="80%" cy="50%" fill="var(--color-on-primary-container)" r="4"></circle>
+<rect fill="var(--color-surface)" height="24" rx="4" stroke="var(--color-primary)" stroke-width="1" width="10%" x="75%" y="30%"></rect>
+<text dominant-baseline="middle" fill="var(--color-primary)" font-family="Inter" font-size="11" font-weight="700" text-anchor="middle" x="80%" y="36%">ROOT CAUSE</text>
+<text fill="var(--color-on-surface)" font-family="IBM Plex Mono" font-size="13" text-anchor="middle" x="80%" y="65%">payment-gateway-v2</text>
+</svg>
+</div>
+<div class="h-12 bg-surface flex items-center px-md gap-lg text-label-caps text-on-surface-variant border-t border-outline-variant/30">
+<div class="flex items-center gap-xs"><span class="w-2 h-2 rounded-full bg-outline"></span> 1,204 Raw Alerts</div>
+<span class="material-symbols-outlined text-[14px]">arrow_right_alt</span>
+<div class="flex items-center gap-xs"><span class="w-2 h-2 rounded-full bg-secondary"></span> 42 Correlated Signals</div>
+<span class="material-symbols-outlined text-[14px]">arrow_right_alt</span>
+<div class="flex items-center gap-xs text-primary"><span class="w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_#0D7C66]"></span> 1 Actionable Incident</div>
+<div class="flex-1"></div>
+<div class="font-mono-code text-[11px] opacity-50">ANALYSIS_TIME: 42ms</div>
+</div>
+</div>
+</section>
+<!-- Product Capability Strip -->
+<section class="w-full max-w-7xl mx-auto px-lg mb-32 relative z-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-sm">
+<!-- Capability 1 -->
+<div class="group bg-surface/80 backdrop-blur border border-outline-variant/20 hover:bg-surface-container-low transition-colors rounded-2xl p-lg shadow-sm hover:shadow-xl cursor-pointer flex flex-col items-start gap-md h-full relative overflow-hidden">
+<div class="absolute right-0 top-0 w-32 h-32 bg-primary/5 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<div class="w-12 h-12 rounded-xl bg-primary-container text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">hub</span>
+</div>
+<div>
+<h3 class="font-title-sm text-on-surface mb-xs font-semibold">Causal Correlation</h3>
+<p class="font-body-sm text-secondary line-clamp-2 group-hover:line-clamp-none transition-all">Automatically group related alerts based on topological proximity and temporal patterns.</p>
+</div>
+<div class="mt-auto pt-md text-primary font-label-caps tracking-widest flex items-center gap-xs opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0">
+                        LEARN MORE <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</div>
+</div>
+<!-- Capability 2 -->
+<div class="group bg-surface/80 backdrop-blur border border-outline-variant/20 hover:bg-surface-container-low transition-colors rounded-2xl p-lg shadow-sm hover:shadow-xl cursor-pointer flex flex-col items-start gap-md h-full relative overflow-hidden">
+<div class="absolute right-0 top-0 w-32 h-32 bg-tertiary/5 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<div class="w-12 h-12 rounded-xl bg-surface-container text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">plumbing</span>
+</div>
+<div>
+<h3 class="font-title-sm text-on-surface mb-xs font-semibold">Explainable RCA</h3>
+<p class="font-body-sm text-secondary line-clamp-2 group-hover:line-clamp-none transition-all">Trace the origin of failures with transparent, evidence-backed root cause deductions.</p>
+</div>
+<div class="mt-auto pt-md text-on-surface font-label-caps tracking-widest flex items-center gap-xs opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0">
+                        LEARN MORE <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</div>
+</div>
+<!-- Capability 3 -->
+<div class="group bg-surface/80 backdrop-blur border border-outline-variant/20 hover:bg-surface-container-low transition-colors rounded-2xl p-lg shadow-sm hover:shadow-xl cursor-pointer flex flex-col items-start gap-md h-full relative overflow-hidden">
+<div class="absolute right-0 top-0 w-32 h-32 bg-secondary/5 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<div class="w-12 h-12 rounded-xl bg-surface-container text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">radar</span>
+</div>
+<div>
+<h3 class="font-title-sm text-on-surface mb-xs font-semibold">Blast Radius</h3>
+<p class="font-body-sm text-secondary line-clamp-2 group-hover:line-clamp-none transition-all">Visualize impacted upstream and downstream services before taking mitigation actions.</p>
+</div>
+<div class="mt-auto pt-md text-on-surface font-label-caps tracking-widest flex items-center gap-xs opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0">
+                        LEARN MORE <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</div>
+</div>
+<!-- Capability 4 -->
+<div class="group bg-surface/80 backdrop-blur border border-outline-variant/20 hover:bg-surface-container-low transition-colors rounded-2xl p-lg shadow-sm hover:shadow-xl cursor-pointer flex flex-col items-start gap-md h-full relative overflow-hidden">
+<div class="absolute right-0 top-0 w-32 h-32 bg-error/5 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<div class="w-12 h-12 rounded-xl bg-surface-container text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">notifications_paused</span>
+</div>
+<div>
+<h3 class="font-title-sm text-on-surface mb-xs font-semibold">Safe Suppression</h3>
+<p class="font-body-sm text-secondary line-clamp-2 group-hover:line-clamp-none transition-all">Intelligently mute redundant noise without missing critical, novel failure modes.</p>
+</div>
+<div class="mt-auto pt-md text-on-surface font-label-caps tracking-widest flex items-center gap-xs opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0">
+                        LEARN MORE <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Deep Analysis / Layout Example Section -->
+<section class="w-full max-w-7xl mx-auto px-lg mb-32 relative z-20">
+<div class="flex flex-col lg:flex-row gap-xl items-center">
+<!-- Text Content -->
+<div class="w-full lg:w-1/3 space-y-lg relative">
+<div class="font-label-caps text-primary tracking-widest uppercase mb-sm flex items-center gap-sm">
+<span class="w-8 h-[1px] bg-primary"></span>
+                        Topology Intelligence
+                    </div>
+<h2 class="text-display-lg text-on-surface font-bold tracking-tight leading-tight">
+                        Context is everything.
+                    </h2>
+<p class="text-body-md text-secondary leading-relaxed">
+                        NEXUS doesn't just read logs. It understands your entire architecture. By continuously analyzing service dependencies, deployment events, and telemetry streams, it builds a real-time graph of your system's reality.
+                    </p>
+<ul class="space-y-sm text-body-sm text-on-surface pt-sm">
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-[16px] text-primary mt-0.5">check_circle</span>
+                            Real-time dependency mapping
+                        </li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-[16px] text-primary mt-0.5">check_circle</span>
+                            Historical state comparison
+                        </li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-[16px] text-primary mt-0.5">check_circle</span>
+                            Cross-cluster awareness
+                        </li>
+</ul>
+</div>
+<!-- Bento Grid Visual -->
+<div class="w-full lg:w-2/3 grid grid-cols-2 gap-md h-[500px]">
+<!-- Main visual cell -->
+<div class="col-span-2 md:col-span-1 md:row-span-2 bg-surface/90 backdrop-blur rounded-2xl shadow-lg border border-outline-variant/30 p-md flex flex-col relative overflow-hidden group">
+<div class="flex justify-between items-center mb-md z-10">
+<span class="font-label-caps text-on-surface-variant">Active Incident</span>
+<span class="px-2 py-0.5 bg-error/10 text-error rounded text-[10px] font-bold">SEV-1</span>
+</div>
+<div class="flex-1 bg-surface-container-low rounded-xl relative overflow-hidden border border-outline-variant/20" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6b4dvAA_oJ9FLJ_s_iRTNLAfpsvWzpK-vVPveZ0yblmqy06Z-wr_oggRDAalOoO0vOp5GjaFO1ur5tlIkmUhr1NPcxRDa3dxnJhtfh-pWDT3T-9FhwScd-zWd_VV3pxDp-KSr7PQuo22XEYWOeJ_NUPAuT4DHqyuJspmAAb1-CjIqjwcq3n8bLhN_zxdFd4FJGfHnUStzzJ8P6nUuuuta1mnwKYi5f03v5Y-svxmaafuTOYiyhewv'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-surface-container/50 backdrop-blur-[2px] flex items-center justify-center p-md">
+<div class="bg-surface p-sm rounded shadow border border-outline/10 font-mono-code text-[10px] text-on-surface-variant w-full truncate">
+                                    [ERROR] ConnectionRefused: db-cluster-04...
+                                </div>
+</div>
+</div>
+</div>
+<!-- Secondary cell top -->
+<div class="col-span-1 bg-surface/90 backdrop-blur rounded-2xl shadow-lg border border-outline-variant/30 p-xl flex flex-col justify-between">
+<span class="font-label-caps text-on-surface-variant">Noise Reduction</span>
+<div class="mt-4">
+<div class="text-[40px] font-display-lg font-bold text-primary tracking-tight">94.2%</div>
+<div class="text-body-sm text-secondary mt-2">Fewer pages for SRE teams last week.</div>
+</div>
+<div class="mt-auto h-8 w-full flex items-end gap-1 opacity-60">
+<div class="w-1/6 bg-outline-variant h-full rounded-t-sm"></div>
+<div class="w-1/6 bg-outline-variant h-[80%] rounded-t-sm"></div>
+<div class="w-1/6 bg-outline-variant h-[90%] rounded-t-sm"></div>
+<div class="w-1/6 bg-primary h-[20%] rounded-t-sm"></div>
+<div class="w-1/6 bg-primary h-[15%] rounded-t-sm"></div>
+<div class="w-1/6 bg-primary h-[10%] rounded-t-sm"></div>
+</div>
+</div>
+<!-- Secondary cell bottom -->
+<div class="col-span-1 bg-primary text-on-primary rounded-2xl shadow-lg shadow-primary/20 p-xl flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-8 -bottom-8 opacity-20 transform rotate-12">
+<img alt="Nexus Logo Background" class="w-48 h-48 mix-blend-overlay" src="https://lh3.googleusercontent.com/aida/AP1WRLsLFrh6SU2O_QbtdXaQJTMfkRjkowfJB8Y0iXy5_Me4Hr9lcHrc5ZFwc2leEgl4wRY1oimGrwW1yoDZMpN7aUc8ochSXBuMyVaJFAj38hjE823YNdmyOtKaZ8bfUkdZP7iYhxQun-POvGuTQPH8Woi2gBL14G5oNVC4pCLwA4Eykh5dt3507roosqnBMQKebNme3zzH9cHLBigcSjeuIPIfE971yH_VagktsZcR3s37Si6RK3NBuGZhpg"/>
+</div>
+<span class="font-label-caps text-on-primary/70 relative z-10">Time to Resolve</span>
+<div class="mt-4 relative z-10">
+<div class="text-[40px] font-display-lg font-bold tracking-tight">4m 12s</div>
+<div class="text-body-sm text-on-primary/80 mt-2">Average MTTR across enterprise cluster.</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Area -->
+<footer class="w-full mt-auto pt-xl border-t border-outline-variant/30 bg-surface-container-lowest/50 backdrop-blur-md relative z-20">
+<div class="max-w-7xl mx-auto px-lg pb-xl">
+<div class="flex flex-col md:flex-row justify-between items-center gap-lg">
+<div class="flex items-center gap-md">
+<img alt="NEXUS Logo" class="h-8 w-8 rounded-sm object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLsLFrh6SU2O_QbtdXaQJTMfkRjkowfJB8Y0iXy5_Me4Hr9lcHrc5ZFwc2leEgl4wRY1oimGrwW1yoDZMpN7aUc8ochSXBuMyVaJFAj38hjE823YNdmyOtKaZ8bfUkdZP7iYhxQun-POvGuTQPH8Woi2gBL14G5oNVC4pCLwA4Eykh5dt3507roosqnBMQKebNme3zzH9cHLBigcSjeuIPIfE971yH_VagktsZcR3s37Si6RK3NBuGZhpg"/>
+<span class="font-headline-md text-title-sm tracking-tight text-primary uppercase">Nexus</span>
+</div>
+<div class="flex flex-wrap justify-center gap-xl text-body-sm text-on-surface-variant font-label-caps tracking-wider">
+<a class="hover:text-primary transition-colors" href="#">Documentation</a>
+<a class="hover:text-primary transition-colors" href="#">API</a>
+<a class="hover:text-primary transition-colors flex items-center gap-xs" href="#">
+                            Status <span class="w-2 h-2 rounded-full bg-primary inline-block shadow-[0_0_8px_#0D7C66]"></span>
+</a>
+<a class="hover:text-primary transition-colors" href="#">Security</a>
+</div>
+</div>
+<div class="mt-lg text-center text-[11px] font-mono-code text-on-surface-variant/50">
+                    © 2024 NEXUS Intelligence Systems. Enterprise SLA Guaranteed.
+                </div>
+</div>
+</footer>
+</div>
+</main>
+<!-- WebGL Background Shader (ANIMATION_13) -->
+<script>
+    const canvas = document.getElementById('shader-bg');
+    const gl = canvas.getContext('webgl');
+
+    if (gl) {
+        const vertexShaderSource = `
+            attribute vec4 a_position;
+            varying vec2 v_texCoord;
+            void main() {
+                gl_Position = a_position;
+                v_texCoord = a_position.xy * 0.5 + 0.5;
+            }
+        `;
+        const fragmentShaderSource = `
+            precision highp float;
+            varying vec2 v_texCoord;
+            uniform float u_time;
+            uniform vec2 u_resolution;
+
+            vec3 colorPrimary = vec3(0.051, 0.486, 0.400); 
+            vec3 colorBg = vec3(0.969, 0.973, 0.969);
+
+            float hash(vec2 p) {
+                p = fract(p * vec2(123.34, 456.21));
+                p += dot(p, p + 45.32);
+                return fract(p.x * p.y);
+            }
+
+            void main() {
+                vec2 uv = v_texCoord;
+                vec2 p = (uv - 0.5) * 2.0;
+                p.x *= u_resolution.x / u_resolution.y;
+
+                float t = u_time * 0.2;
+                
+                float flow = sin(p.x * 2.0 + t) * 0.5 + cos(p.y * 3.0 - t * 0.5) * 0.5;
+                vec3 col = mix(colorBg, colorBg * 0.98, uv.y);
+                
+                for(float i=0.0; i<40.0; i++) {
+                    float h = hash(vec2(i, 1.0));
+                    float speed = 0.1 + h * 0.4;
+                    float x = fract(h * 134.5 + u_time * speed) * 4.0 - 2.0;
+                    float y = sin(x * 2.0 + h * 10.0) * 0.4 + (h * 2.0 - 1.0);
+                    
+                    vec2 partPos = vec2(x, y);
+                    float d = length(p - partPos);
+                    
+                    float convergence = smoothstep(1.5, 0.0, length(p));
+                    float size = 0.002 + h * 0.003;
+                    float glow = 0.01 / (d + 0.001);
+                    
+                    vec3 partCol = mix(colorPrimary, vec3(0.8, 1.0, 0.9), h);
+                    col += partCol * glow * size * (0.5 + 0.5 * sin(u_time * 2.0 + h * 6.28));
+                }
+
+                col *= 1.0 - length(uv - 0.5) * 0.2;
+                gl_FragColor = vec4(col, 1.0);
+            }
+        `;
+
+        function createShader(gl, type, source) {
+            const shader = gl.createShader(type);
+            gl.shaderSource(shader, source);
+            gl.compileShader(shader);
+            return shader;
+        }
+
+        const vertexShader = createShader(gl, gl.VERTEX_SHADER, vertexShaderSource);
+        const fragmentShader = createShader(gl, gl.FRAGMENT_SHADER, fragmentShaderSource);
+        const program = gl.createProgram();
+        gl.attachShader(program, vertexShader);
+        gl.attachShader(program, fragmentShader);
+        gl.linkProgram(program);
+        gl.useProgram(program);
+
+        const positionBuffer = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, positionBuffer);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+
+        const positionLocation = gl.getAttribLocation(program, "a_position");
+        gl.enableVertexAttribArray(positionLocation);
+        gl.vertexAttribPointer(positionLocation, 2, gl.FLOAT, false, 0, 0);
+
+        const timeLocation = gl.getUniformLocation(program, "u_time");
+        const resolutionLocation = gl.getUniformLocation(program, "u_resolution");
+
+        function render(time) {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            gl.viewport(0, 0, canvas.width, canvas.height);
+            
+            gl.uniform1f(timeLocation, time * 0.001);
+            gl.uniform2f(resolutionLocation, canvas.width, canvas.height);
+            
+            gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+            requestAnimationFrame(render);
+        }
+        requestAnimationFrame(render);
+    }
+</script>
+<!-- Three.js Scene (ANIMATION_16) -->
+<script>
+(function() {
+  const container = document.getElementById('threejs-container-ANIMATION_14');
+  const devicePixelRatio = window.devicePixelRatio || 1;
+  const scene = new THREE.Scene();
+  const width = container.clientWidth || window.innerWidth;
+  const height = container.clientHeight || window.innerHeight;
+  const camera = new THREE.PerspectiveCamera(75, width / height, 0.1, 1000);
+  const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+
+  renderer.setSize(width, height);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  container.appendChild(renderer.domElement);
+
+  const nodes = [];
+  const nodeGroup = new THREE.Group();
+  scene.add(nodeGroup);
+
+  // Function to create a NEXUS Intelligence Node
+  function createNode() {
+    const group = new THREE.Group();
+    
+    const coreGeo = new THREE.IcosahedronGeometry(1.2, 1);
+    const coreMat = new THREE.MeshPhongMaterial({
+        color: 0x0D7C66,
+        transparent: true,
+        opacity: 0.4,
+        wireframe: true,
+        shininess: 100
+    });
+    const core = new THREE.Mesh(coreGeo, coreMat);
+    group.add(core);
+
+    const outerGeo = new THREE.IcosahedronGeometry(1.8, 0);
+    const outerMat = new THREE.MeshPhongMaterial({
+        color: 0x0D7C66,
+        transparent: true,
+        opacity: 0.05,
+        wireframe: false,
+        flatShading: true
+    });
+    const outer = new THREE.Mesh(outerGeo, outerMat);
+    group.add(outer);
+
+    const glowGeo = new THREE.SphereGeometry(0.8, 32, 32);
+    const glowMat = new THREE.MeshBasicMaterial({
+        color: 0x0D7C66,
+        transparent: true,
+        opacity: 0.15
+    });
+    const glow = new THREE.Mesh(glowGeo, glowMat);
+    group.add(glow);
+
+    return { group, core, outer };
+  }
+
+  // Scatter nodes around the periphery
+  const nodeCount = 12;
+  for (let i = 0; i < nodeCount; i++) {
+    const node = createNode();
+    const radius = 10 + Math.random() * 8;
+    const theta = (i / nodeCount) * Math.PI * 2 + Math.random();
+    const phi = (Math.random() - 0.5) * Math.PI;
+
+    node.group.position.set(
+      radius * Math.cos(theta) * Math.cos(phi),
+      radius * Math.sin(phi),
+      radius * Math.sin(theta) * Math.cos(phi)
+    );
+    
+    const scale = 0.5 + Math.random() * 1.2;
+    node.group.scale.setScalar(scale);
+    
+    node.rotationSpeed = {
+      x: (Math.random() - 0.5) * 0.01,
+      y: (Math.random() - 0.5) * 0.01
+    };
+    
+    nodes.push(node);
+    nodeGroup.add(node.group);
+  }
+
+  const ambientLight = new THREE.AmbientLight(0xffffff, 0.4);
+  scene.add(ambientLight);
+
+  const pointLight = new THREE.PointLight(0x0D7C66, 1.2, 30);
+  pointLight.position.set(0, 5, 10);
+  scene.add(pointLight);
+
+  camera.position.z = 18;
+
+  function animate() {
+    requestAnimationFrame(animate);
+    
+    nodes.forEach(node => {
+      node.group.rotation.x += node.rotationSpeed.x;
+      node.group.rotation.y += node.rotationSpeed.y;
+      node.core.scale.setScalar(1 + Math.sin(Date.now() * 0.001 + nodes.indexOf(node)) * 0.05);
+    });
+
+    nodeGroup.rotation.y += 0.001;
+    
+    renderer.render(scene, camera);
+  }
+
+  window.addEventListener('resize', () => {
+    const w = container.clientWidth || window.innerWidth;
+    const h = container.clientHeight || window.innerHeight;
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h);
+  });
+
+  animate();
+
+})();
+</script>
+</body></html>

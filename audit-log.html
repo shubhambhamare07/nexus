@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;} .material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 20;}</style><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-primary-fixed":"#002019","primary-fixed-dim":"#7bd7bd","on-secondary-fixed":"#161d1f","outline-variant":"#bdc9c4","secondary-container":"#dae1e3","on-secondary-container":"#5d6466","error":"#ba1a1a","surface-bright":"#f9f9f8","inverse-on-surface":"#f0f1f0","error-container":"#ffdad6","secondary-fixed":"#dde4e6","tertiary-fixed":"#cce5ff","on-surface-variant":"#3e4945","on-error-container":"#93000a","on-background":"#191c1c","surface":"#f9f9f8","on-tertiary-container":"#e9f3ff","on-primary-fixed-variant":"#005141","tertiary-container":"#0074af","on-tertiary":"#ffffff","surface-variant":"#e1e3e2","surface-container":"#edeeed","secondary-fixed-dim":"#c1c8ca","on-secondary-fixed-variant":"#41484a","primary-container":"#0d7c66","primary-fixed":"#97f4d9","primary":"#00614f","secondary":"#586062","on-primary":"#ffffff","on-secondary":"#ffffff","inverse-primary":"#7bd7bd","surface-dim":"#d9dad9","on-surface":"#191c1c","outline":"#6e7a75","background":"#f9f9f8","on-tertiary-fixed":"#001d31","tertiary-fixed-dim":"#92ccff","surface-container-highest":"#e1e3e2","on-tertiary-fixed-variant":"#004b73","surface-tint":"#006b57","on-primary-container":"#bbffe9","inverse-surface":"#2e3131","surface-container-high":"#e7e8e7","surface-container-low":"#f3f4f3","tertiary":"#005a8a","on-error":"#ffffff","surface-container-lowest":"#ffffff"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"md":"16px","xs":"4px","gutter":"16px","sm":"8px","container-margin":"24px","lg":"24px","xl":"32px","base":"8px"},"fontFamily":{"body-sm":["Inter"],"mono-code":["IBM Plex Mono"],"label-caps":["Inter"],"body-md":["Inter"],"headline-md":["Inter"],"title-sm":["Inter"],"display-lg":["Inter"]},"fontSize":{"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"mono-code":["13px",{"lineHeight":"18px","fontWeight":"450"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"title-sm":["18px",{"lineHeight":"24px","fontWeight":"500"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}]}}}}</script></head><body class="bg-background font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-72 bg-inverse-surface text-inverse-on-surface z-50 flex flex-col border-r border-outline-variant/10"><div class="p-md flex items-center gap-xs mb-lg"><img alt="NEXUS logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLsLFrh6SU2O_QbtdXaQJTMfkRjkowfJB8Y0iXy5_Me4Hr9lcHrc5ZFwc2leEgl4wRY1oimGrwW1yoDZMpN7aUc8ochSXBuMyVaJFAj38hjE823YNdmyOtKaZ8bfUkdZP7iYhxQun-POvGuTQPH8Woi2gBL14G5oNVC4pCLwA4Eykh5dt3507roosqnBMQKebNme3zzH9cHLBigcSjeuIPIfE971yH_VagktsZcR3s37Si6RK3NBuGZhpg"/><span class="font-headline-md text-headline-md tracking-tight text-primary-fixed">NEXUS</span></div><nav class="flex-1 px-md space-y-lg overflow-y-auto" data-active-classes="bg-primary text-on-primary rounded-lg"><div class="space-y-xs"><p class="px-md font-label-caps text-label-caps text-on-secondary-fixed-variant uppercase opacity-60">Operations</p><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="command-center" href="command-center.html"><span class="material-symbols-outlined mr-md">dashboard_customize</span>Command Center</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="live-alert-stream" href="live-alert-stream.html"><span class="material-symbols-outlined mr-md">sensors</span>Live Alert Stream</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="correlation-processing" href="correlation-processing.html"><span class="material-symbols-outlined mr-md">schema</span>Correlation Processing</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="incident-intelligence" href="incident-intelligence.html"><span class="material-symbols-outlined mr-md">psychology</span>Incident Intelligence</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="root-cause-analysis" href="root-cause-analysis.html"><span class="material-symbols-outlined mr-md">troubleshoot</span>Root Cause Analysis</a></div><div class="space-y-xs"><p class="px-md font-label-caps text-label-caps text-on-secondary-fixed-variant uppercase opacity-60">Analysis</p><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="service-topology" href="service-topology.html"><span class="material-symbols-outlined mr-md">hub</span>Service Topology</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="blast-radius" href="blast-radius.html"><span class="material-symbols-outlined mr-md">adjust</span>Blast Radius</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="incident-timeline" href="incident-timeline.html"><span class="material-symbols-outlined mr-md">history_toggle_off</span>Incident Timeline</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="noise-reduction" href="noise-reduction.html"><span class="material-symbols-outlined mr-md">filter_alt_off</span>Noise Reduction</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="incident-history" href="incident-history.html"><span class="material-symbols-outlined mr-md">history</span>Incident History</a></div><div class="space-y-xs"><p class="px-md font-label-caps text-label-caps text-on-secondary-fixed-variant uppercase opacity-60">Configuration</p><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="alert-sources" href="alert-sources.html"><span class="material-symbols-outlined mr-md">input</span>Alert Sources</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="correlation-rules" href="correlation-rules.html"><span class="material-symbols-outlined mr-md">rule</span>Correlation Rules</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="integrations" href="integrations.html"><span class="material-symbols-outlined mr-md">integration_instructions</span>Integrations</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="team-settings" href="team-settings.html"><span class="material-symbols-outlined mr-md">settings</span>Team & Settings</a><a aria-current="page" class="flex items-center px-md py-sm transition-all bg-primary text-on-primary rounded-lg" data-path="audit-log" href="audit-log.html"><span class="material-symbols-outlined mr-md">receipt_long</span>Audit Log</a></div></nav></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/80 backdrop-blur-md border-b border-outline-variant z-40 flex items-center justify-between px-lg"><div class="flex items-center gap-sm text-body-sm font-label-caps text-on-surface-variant uppercase tracking-widest"><span class="opacity-50">Nexus</span><span class="material-symbols-outlined text-[14px]">chevron_right</span><span>Configuration</span><span class="material-symbols-outlined text-[14px]">chevron_right</span><span class="text-primary font-bold">Audit Log</span></div><div class="flex items-center gap-xl"><div class="flex items-center gap-md bg-surface-container-low px-md py-xs rounded-full border border-outline-variant/30"><div class="flex items-center gap-xs"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span><span class="text-body-sm font-label-caps">System Healthy</span></div><div class="w-[1px] h-3 bg-outline-variant"></div><div class="text-body-sm font-label-caps text-on-surface-variant opacity-60">Simulation: Standby</div></div><div class="flex items-center gap-lg"><button onclick="window.location.href='correlation-processing.html';" class="bg-primary text-on-primary px-md py-xs rounded font-label-caps text-label-caps hover:bg-primary-container transition-colors">Run Incident Simulation</button><img alt="Profile" class="w-8 h-8 rounded-full border border-primary/20 object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvyXmtgn0xIK1OjFFJWVX1rCTNDQHB-rHySWcv_gv7llRRf3Q21uk0gtyMUc1EiEm91pBFHcRRV37ycN5nHUC9MdCLObwv79ETqkpk7dT0U5XS3jueXZKeeWFHcvFuvKWPnSfmoPPcjbpOJz0R3lYi8-Kh7YpgBmIsTVHUZXcwRGnc388wt0aODcQ195HAaTq6aQhIEYa9TklflMUy6wzWx_kMUHU2dSZbIjYxAR8K1IrxUUzvvdJH45A"/></div></div></header><main class="relative pt-16 bg-background min-h-screen"><div class="flex flex-col w-full h-full relative">
+<!-- Header Section with Filters -->
+<div class="flex flex-col px-lg pt-lg pb-md gap-lg bg-surface relative z-10">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-md">
+<div class="flex flex-col gap-xs">
+<h1 class="font-display-lg text-display-lg text-on-surface uppercase tracking-tighter">System Activity</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+          Immutable audit log of all system changes, alert state mutations, and operator interventions across the Nexus cluster. High-density view optimized for forensic reconstruction.
+        </p>
+</div>
+<div class="flex items-center gap-sm">
+<button onclick="alert('Exporting Audit Log CSV...');" class="flex items-center gap-xs px-md py-sm rounded bg-surface-container-high hover:bg-surface-container-highest transition-colors text-on-surface font-label-caps text-label-caps uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">download</span> Export CSV
+        </button>
+<button onclick="alert('Live Sync Active - Streaming Realtime Cluster Events...');" class="flex items-center gap-xs px-md py-sm rounded bg-primary text-on-primary hover:bg-primary-container transition-colors font-label-caps text-label-caps uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">sync</span> Live Sync Active
+        </button>
+</div>
+</div>
+<!-- Filter Bar -->
+<div class="flex flex-wrap gap-sm items-center bg-surface-container-low p-sm rounded border-l-2 border-l-primary/50 relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+<div class="flex items-center gap-xs text-on-surface-variant px-sm border-r border-outline-variant/30 relative z-10">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+<span class="font-label-caps text-label-caps uppercase tracking-widest opacity-70">Filters</span>
+</div>
+<div class="relative z-10">
+<select class="appearance-none bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface font-body-sm text-body-sm py-xs pl-sm pr-xl rounded outline-none border-none cursor-pointer focus:ring-1 focus:ring-primary/50 min-w-[140px]">
+<option>Time: Last 24h</option>
+<option>Time: Last 7 days</option>
+<option>Time: Last 30 days</option>
+<option>Custom Range...</option>
+</select>
+<span class="material-symbols-outlined absolute right-sm top-1/2 -translate-y-1/2 text-[16px] text-on-surface-variant pointer-events-none">arrow_drop_down</span>
+</div>
+<div class="relative z-10">
+<select class="appearance-none bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface font-body-sm text-body-sm py-xs pl-sm pr-xl rounded outline-none border-none cursor-pointer focus:ring-1 focus:ring-primary/50 min-w-[140px]">
+<option>Actor: All Actors</option>
+<option>Actor: Operator</option>
+<option>Actor: System/Auto</option>
+<option>Actor: API Key</option>
+</select>
+<span class="material-symbols-outlined absolute right-sm top-1/2 -translate-y-1/2 text-[16px] text-on-surface-variant pointer-events-none">arrow_drop_down</span>
+</div>
+<div class="relative z-10">
+<select class="appearance-none bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface font-body-sm text-body-sm py-xs pl-sm pr-xl rounded outline-none border-none cursor-pointer focus:ring-1 focus:ring-primary/50 min-w-[160px]">
+<option>Action: All Types</option>
+<option>State Mutation</option>
+<option>Configuration Change</option>
+<option>Access/Auth</option>
+</select>
+<span class="material-symbols-outlined absolute right-sm top-1/2 -translate-y-1/2 text-[16px] text-on-surface-variant pointer-events-none">arrow_drop_down</span>
+</div>
+<div class="flex-1 min-w-[200px] relative z-10">
+<div class="flex items-center bg-surface-container rounded px-sm py-xs focus-within:ring-1 focus-within:ring-primary/50 transition-shadow">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant mr-xs">search</span>
+<input class="bg-transparent border-none outline-none font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/50 w-full" placeholder="Search Object IDs, Reasons..." type="text"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Audit Table Container -->
+<div class="flex-1 px-lg pb-lg overflow-hidden relative flex">
+<!-- Main Table View -->
+<div class="flex-1 bg-surface-container-lowest rounded-md shadow-sm border border-outline-variant/30 flex flex-col overflow-hidden transition-all duration-300" id="auditTableContainer">
+<!-- Table Header -->
+<div class="grid grid-cols-[160px_1fr_180px_1.5fr_1fr_140px] gap-sm px-md py-sm bg-surface-container-low border-b border-outline-variant/30 sticky top-0 z-20">
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider flex items-center gap-xs cursor-pointer hover:text-on-surface">Timestamp <span class="material-symbols-outlined text-[14px]">arrow_downward</span></div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Actor</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Action</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Object / Target</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Reason Context</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider text-right">Confidence</div>
+</div>
+<!-- Table Body (Scrollable) -->
+<div class="flex-1 overflow-y-auto">
+<div class="flex flex-col">
+<!-- Row 1: Alert Suppressed -->
+<div class="grid grid-cols-[160px_1fr_180px_1.5fr_1fr_140px] gap-sm px-md py-sm border-b border-outline-variant/10 hover:bg-surface-container-lowest/50 cursor-pointer transition-colors group audit-row" onclick="openDrawer('evt-8472')">
+<div class="font-mono-code text-mono-code text-on-surface-variant opacity-80 flex items-center">
+              10:42:15.392 UTC
+            </div>
+<div class="flex items-center gap-xs">
+<div class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-caps text-label-caps font-mono-code">AK</div>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Alex K. (SRE)</span>
+</div>
+<div class="flex items-center">
+<span class="inline-flex items-center gap-xs px-2 py-0.5 rounded bg-surface-variant text-on-surface-variant font-label-caps text-[10px] uppercase tracking-wider border border-outline-variant/30 font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Alert Suppressed
+               </span>
+</div>
+<div class="font-mono-code text-mono-code text-on-surface truncate group-hover:text-primary transition-colors">
+              ALRT-992-KAFKA-LAG
+            </div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate opacity-80">
+              "Expected lag during scheduled compaction job."
+            </div>
+<div class="flex items-center justify-end">
+<div class="flex items-center gap-xs">
+<div class="h-1.5 w-12 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-full"></div>
+</div>
+<span class="font-mono-code text-[11px] text-on-surface-variant">N/A</span>
+</div>
+</div>
+</div>
+<!-- Row 2: Rule Created -->
+<div class="grid grid-cols-[160px_1fr_180px_1.5fr_1fr_140px] gap-sm px-md py-sm border-b border-outline-variant/10 hover:bg-surface-container-lowest/50 cursor-pointer transition-colors group audit-row bg-surface-container-lowest" onclick="openDrawer('evt-8473')">
+<div class="font-mono-code text-mono-code text-on-surface-variant opacity-80 flex items-center">
+              10:35:02.118 UTC
+            </div>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px] text-primary/70">smart_toy</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Nexus Auto-Tuner</span>
+</div>
+<div class="flex items-center">
+<span class="inline-flex items-center gap-xs px-2 py-0.5 rounded bg-surface-variant text-on-surface-variant font-label-caps text-[10px] uppercase tracking-wider border border-outline-variant/30 font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Rule Created
+               </span>
+</div>
+<div class="font-mono-code text-mono-code text-on-surface truncate group-hover:text-primary transition-colors">
+              RULE-DYN-TH-MEM-04
+            </div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate opacity-80">
+              Pattern matched: High mem variance in us-east-1a
+            </div>
+<div class="flex items-center justify-end">
+<div class="flex items-center gap-xs">
+<div class="h-1.5 w-12 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[92%]"></div>
+</div>
+<span class="font-mono-code text-[11px] text-primary">92%</span>
+</div>
+</div>
+</div>
+<!-- Row 3: Root Cause Overridden -->
+<div class="grid grid-cols-[160px_1fr_180px_1.5fr_1fr_140px] gap-sm px-md py-sm border-b border-outline-variant/10 hover:bg-surface-container-lowest/50 cursor-pointer transition-colors group audit-row" onclick="openDrawer('evt-8474')">
+<div class="font-mono-code text-mono-code text-on-surface-variant opacity-80 flex items-center">
+              10:15:44.901 UTC
+            </div>
+<div class="flex items-center gap-xs">
+<div class="w-6 h-6 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-label-caps text-label-caps font-mono-code">MJ</div>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Maria J. (Lead)</span>
+</div>
+<div class="flex items-center">
+<span class="inline-flex items-center gap-xs px-2 py-0.5 rounded bg-error-container/30 text-on-surface font-label-caps text-[10px] uppercase tracking-wider border border-error/20 font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span> RC Overridden
+               </span>
+</div>
+<div class="font-mono-code text-mono-code text-on-surface truncate group-hover:text-primary transition-colors">
+              INC-2023-11-801
+            </div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate opacity-80">
+              "AI misidentified DB lock; actual issue is network partition."
+            </div>
+<div class="flex items-center justify-end">
+<div class="flex items-center gap-xs">
+<div class="h-1.5 w-12 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-error w-[15%]"></div>
+</div>
+<span class="font-mono-code text-[11px] text-error">Sys: 15%</span>
+</div>
+</div>
+</div>
+<!-- Row 4: Incident Assigned -->
+<div class="grid grid-cols-[160px_1fr_180px_1.5fr_1fr_140px] gap-sm px-md py-sm border-b border-outline-variant/10 hover:bg-surface-container-lowest/50 cursor-pointer transition-colors group audit-row" onclick="openDrawer('evt-8475')">
+<div class="font-mono-code text-mono-code text-on-surface-variant opacity-80 flex items-center">
+              09:55:10.002 UTC
+            </div>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">api</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">PagerDuty Sync</span>
+</div>
+<div class="flex items-center">
+<span class="inline-flex items-center gap-xs px-2 py-0.5 rounded bg-surface-variant text-on-surface-variant font-label-caps text-[10px] uppercase tracking-wider border border-outline-variant/30 font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-fixed-dim"></span> Assigned
+               </span>
+</div>
+<div class="font-mono-code text-mono-code text-on-surface truncate group-hover:text-primary transition-colors">
+              INC-2023-11-801 → Alex K.
+            </div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate opacity-80">
+              Escalation policy: Core-Infra-L1
+            </div>
+<div class="flex items-center justify-end">
+<div class="flex items-center gap-xs">
+<div class="h-1.5 w-12 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-full"></div>
+</div>
+<span class="font-mono-code text-[11px] text-on-surface-variant">Ext</span>
+</div>
+</div>
+</div>
+<!-- Row 5: Incident Resolved -->
+<div class="grid grid-cols-[160px_1fr_180px_1.5fr_1fr_140px] gap-sm px-md py-sm border-b border-outline-variant/10 hover:bg-surface-container-lowest/50 cursor-pointer transition-colors group audit-row" onclick="openDrawer('evt-8476')">
+<div class="font-mono-code text-mono-code text-on-surface-variant opacity-80 flex items-center">
+              09:30:00.145 UTC
+            </div>
+<div class="flex items-center gap-xs">
+<div class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-caps text-label-caps font-mono-code">AK</div>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Alex K. (SRE)</span>
+</div>
+<div class="flex items-center">
+<span class="inline-flex items-center gap-xs px-2 py-0.5 rounded bg-primary/10 text-primary font-label-caps text-[10px] uppercase tracking-wider border border-primary/20 font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Resolved
+               </span>
+</div>
+<div class="font-mono-code text-mono-code text-on-surface truncate group-hover:text-primary transition-colors">
+              INC-2023-11-799
+            </div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate opacity-80">
+              "Rollback complete. Error rates nominal."
+            </div>
+<div class="flex items-center justify-end">
+<div class="flex items-center gap-xs">
+<div class="h-1.5 w-12 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-full"></div>
+</div>
+<span class="font-mono-code text-[11px] text-on-surface-variant">N/A</span>
+</div>
+</div>
+</div>
+<!-- Row 6: Notification Sent -->
+<div class="grid grid-cols-[160px_1fr_180px_1.5fr_1fr_140px] gap-sm px-md py-sm border-b border-outline-variant/10 hover:bg-surface-container-lowest/50 cursor-pointer transition-colors group audit-row" onclick="openDrawer('evt-8477')">
+<div class="font-mono-code text-mono-code text-on-surface-variant opacity-80 flex items-center">
+              09:15:22.001 UTC
+            </div>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">webhook</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Slack Integration</span>
+</div>
+<div class="flex items-center">
+<span class="inline-flex items-center gap-xs px-2 py-0.5 rounded bg-surface-variant text-on-surface-variant font-label-caps text-[10px] uppercase tracking-wider border border-outline-variant/30 font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Notification
+               </span>
+</div>
+<div class="font-mono-code text-mono-code text-on-surface truncate group-hover:text-primary transition-colors">
+              #sre-alerts-critical
+            </div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate opacity-80">
+              Broadcast payload for INC-2023-11-799
+            </div>
+<div class="flex items-center justify-end">
+<div class="flex items-center gap-xs">
+<div class="h-1.5 w-12 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-full"></div>
+</div>
+<span class="font-mono-code text-[11px] text-on-surface-variant">Ext</span>
+</div>
+</div>
+</div>
+<!-- Row 7: Alert Reinstated -->
+<div class="grid grid-cols-[160px_1fr_180px_1.5fr_1fr_140px] gap-sm px-md py-sm border-b border-outline-variant/10 hover:bg-surface-container-lowest/50 cursor-pointer transition-colors group audit-row" onclick="openDrawer('evt-8478')">
+<div class="font-mono-code text-mono-code text-on-surface-variant opacity-80 flex items-center">
+              08:45:11.883 UTC
+            </div>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px] text-primary/70">smart_toy</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Nexus Watchdog</span>
+</div>
+<div class="flex items-center">
+<span class="inline-flex items-center gap-xs px-2 py-0.5 rounded bg-error-container/20 text-on-surface font-label-caps text-[10px] uppercase tracking-wider border border-error/30 font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span> Alert Reinstated
+               </span>
+</div>
+<div class="font-mono-code text-mono-code text-on-surface truncate group-hover:text-primary transition-colors">
+              ALRT-404-API-GW
+            </div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate opacity-80">
+              Suppression expired; error condition persists.
+            </div>
+<div class="flex items-center justify-end">
+<div class="flex items-center gap-xs">
+<div class="h-1.5 w-12 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[98%]"></div>
+</div>
+<span class="font-mono-code text-[11px] text-primary">98%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Table Footer / Pagination -->
+<div class="flex items-center justify-between px-md py-sm bg-surface-container-low border-t border-outline-variant/30">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Showing 1-7 of 1,204 events</span>
+<div class="flex items-center gap-xs">
+<button class="w-8 h-8 flex items-center justify-center rounded hover:bg-surface-container text-on-surface-variant disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded bg-primary/10 text-primary font-body-sm text-body-sm font-medium font-mono-code">1</button>
+<button class="w-8 h-8 flex items-center justify-center rounded hover:bg-surface-container text-on-surface-variant font-body-sm text-body-sm font-mono-code">2</button>
+<button class="w-8 h-8 flex items-center justify-center rounded hover:bg-surface-container text-on-surface-variant font-body-sm text-body-sm font-mono-code">3</button>
+<span class="text-on-surface-variant px-xs">...</span>
+<button class="w-8 h-8 flex items-center justify-center rounded hover:bg-surface-container text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Detail Drawer (Hidden by default, slides in) -->
+<div class="w-0 opacity-0 overflow-hidden transition-all duration-300 flex flex-col bg-surface-container-lowest border-y border-r border-outline-variant/30 shadow-[-4px_0_12px_rgba(0,0,0,0.02)] ml-0" id="detailDrawer">
+<!-- Drawer Header -->
+<div class="flex items-center justify-between px-md py-sm border-b border-outline-variant/30 bg-surface-container-low">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">manage_search</span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-on-surface">Event Record <span class="text-on-surface-variant opacity-70 font-mono-code" id="drawerEventId">EVT-8472</span></span>
+</div>
+<button class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-surface-container text-on-surface-variant transition-colors" onclick="closeDrawer()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Drawer Content (Scrollable) -->
+<div class="flex-1 overflow-y-auto p-md flex flex-col gap-lg">
+<!-- Key-Value Pairs -->
+<div class="grid grid-cols-2 gap-y-md gap-x-sm">
+<div class="flex flex-col gap-xs">
+<span class="font-label-caps text-[10px] uppercase tracking-wider text-on-surface-variant opacity-70">Timestamp (UTC)</span>
+<span class="font-mono-code text-[13px] text-on-surface">2023-10-27T10:42:15.392Z</span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-caps text-[10px] uppercase tracking-wider text-on-surface-variant opacity-70">Action Type</span>
+<span class="inline-flex w-fit items-center gap-xs px-2 py-0.5 rounded bg-surface-variant text-on-surface-variant font-label-caps text-[10px] uppercase tracking-wider border border-outline-variant/30 font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Alert Suppressed
+               </span>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-caps text-[10px] uppercase tracking-wider text-on-surface-variant opacity-70">Actor</span>
+<div class="flex items-center gap-xs">
+<div class="w-5 h-5 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-caps text-[9px] font-mono-code">AK</div>
+<span class="font-body-sm text-body-sm text-on-surface">Alex K. (sre-admin)</span>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="font-label-caps text-[10px] uppercase tracking-wider text-on-surface-variant opacity-70">IP Address</span>
+<span class="font-mono-code text-[13px] text-on-surface-variant">192.168.1.104</span>
+</div>
+</div>
+<div class="w-full h-px bg-outline-variant/20"></div>
+<!-- Object Details -->
+<div class="flex flex-col gap-sm">
+<span class="font-label-caps text-[10px] uppercase tracking-wider text-on-surface-variant opacity-70">Target Object</span>
+<div class="bg-surface-container rounded p-sm border border-outline-variant/30 flex justify-between items-center">
+<span class="font-mono-code text-[13px] text-on-surface">ALRT-992-KAFKA-LAG</span>
+<button onclick="window.location.href='live-alert-stream.html';" class="material-symbols-outlined text-[16px] text-primary hover:text-primary-container transition-colors">open_in_new</button>
+</div>
+</div>
+<!-- Reason / Note -->
+<div class="flex flex-col gap-sm">
+<span class="font-label-caps text-[10px] uppercase tracking-wider text-on-surface-variant opacity-70">Operator Note / Reason</span>
+<div class="bg-surface-container-lowest rounded p-sm border border-l-4 border-l-secondary border-outline-variant/30 font-body-sm text-body-sm text-on-surface italic">
+             "Expected lag during scheduled compaction job. Suppressing for 2 hours to avoid noise."
+           </div>
+</div>
+<!-- JSON Payload Snippet -->
+<div class="flex flex-col gap-sm mt-auto pt-md border-t border-outline-variant/20">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-[10px] uppercase tracking-wider text-on-surface-variant opacity-70">Raw Event Payload</span>
+<button onclick="alert('Copied RAW Event JSON payload to clipboard!');" class="font-label-caps text-[10px] uppercase tracking-wider text-primary hover:underline">Copy JSON</button>
+</div>
+<div class="bg-[#1e1e1e] text-[#d4d4d4] p-sm rounded font-mono-code text-[11px] leading-relaxed overflow-x-auto">
+<pre><code>{
+  "eventId": "evt-8472",
+  "type": "state_mutation.suppress",
+  "timestamp": 1698403335392,
+  "actor": {
+    "id": "usr-alexk",
+    "type": "human"
+  },
+  "target": {
+    "id": "alrt-992-kafka-lag",
+    "entity": "alert"
+  },
+  "metadata": {
+    "duration_ms": 7200000,
+    "reason_provided": true
+  }
+}</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function openDrawer(eventId) {
+    const container = document.getElementById('auditTableContainer');
+    const drawer = document.getElementById('detailDrawer');
+    const eventIdSpan = document.getElementById('drawerEventId');
+    
+    // Update content
+    eventIdSpan.textContent = eventId.toUpperCase();
+
+    // Adjust classes for layout shift
+    container.classList.remove('rounded-md');
+    container.classList.add('rounded-l-md');
+    
+    drawer.classList.remove('w-0', 'opacity-0', 'ml-0');
+    drawer.classList.add('w-[380px]', 'opacity-100', 'ml-0');
+
+    // Highlight active row
+    document.querySelectorAll('.audit-row').forEach(row => {
+      row.classList.remove('bg-surface-container-highest', 'border-l-2', 'border-l-primary');
+      row.classList.add('border-l-0');
+    });
+    const clickedRow = event.currentTarget;
+    if(clickedRow) {
+      clickedRow.classList.add('bg-surface-container-highest', 'border-l-2', 'border-l-primary');
+    }
+  }
+
+  function closeDrawer() {
+    const container = document.getElementById('auditTableContainer');
+    const drawer = document.getElementById('detailDrawer');
+    
+    container.classList.add('rounded-md');
+    container.classList.remove('rounded-l-md');
+    
+    drawer.classList.add('w-0', 'opacity-0');
+    drawer.classList.remove('w-[380px]', 'opacity-100');
+
+    document.querySelectorAll('.audit-row').forEach(row => {
+      row.classList.remove('bg-surface-container-highest', 'border-l-2', 'border-l-primary');
+      row.classList.add('border-l-0');
+    });
+  }
+</script></main></div></body></html>

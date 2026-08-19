@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"error-container":"#ffdad6","primary":"#00614f","on-secondary-fixed-variant":"#41484a","on-background":"#191c1c","primary-fixed-dim":"#7bd7bd","inverse-on-surface":"#f0f1f0","on-tertiary-fixed-variant":"#004b73","error":"#ba1a1a","surface-container-low":"#f3f4f3","surface-tint":"#006b57","secondary":"#586062","tertiary-fixed-dim":"#92ccff","on-error":"#ffffff","inverse-primary":"#7bd7bd","on-surface-variant":"#3e4945","background":"#f9f9f8","outline":"#6e7a75","secondary-container":"#dae1e3","on-tertiary-fixed":"#001d31","tertiary-fixed":"#cce5ff","surface-dim":"#d9dad9","outline-variant":"#bdc9c4","surface-container":"#edeeed","on-primary-fixed":"#002019","on-tertiary":"#ffffff","secondary-fixed-dim":"#c1c8ca","primary-container":"#0d7c66","on-primary-fixed-variant":"#005141","surface":"#f9f9f8","inverse-surface":"#2e3131","tertiary-container":"#0074af","on-tertiary-container":"#e9f3ff","on-error-container":"#93000a","on-secondary-fixed":"#161d1f","secondary-fixed":"#dde4e6","surface-variant":"#e1e3e2","primary-fixed":"#97f4d9","surface-bright":"#f9f9f8","on-primary-container":"#bbffe9","on-secondary-container":"#5d6466","surface-container-highest":"#e1e3e2","on-secondary":"#ffffff","surface-container-high":"#e7e8e7","tertiary":"#005a8a","surface-container-lowest":"#ffffff","on-primary":"#ffffff","on-surface":"#191c1c"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"gutter":"16px","base":"8px","sm":"8px","lg":"24px","xl":"32px","xs":"4px","md":"16px","container-margin":"24px"},"fontFamily":{"body-md":["Inter"],"headline-md":["Inter"],"label-caps":["Inter"],"title-sm":["Inter"],"display-lg":["Inter"],"mono-code":["IBM Plex Mono"],"body-sm":["Inter"]},"fontSize":{"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"700"}],"title-sm":["18px",{"lineHeight":"24px","fontWeight":"500"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"mono-code":["13px",{"lineHeight":"18px","fontWeight":"450"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-72 bg-inverse-surface text-inverse-on-surface z-50 flex flex-col border-r border-outline-variant/10"><div class="p-md flex items-center gap-xs mb-lg"><img alt="NEXUS logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLsLFrh6SU2O_QbtdXaQJTMfkRjkowfJB8Y0iXy5_Me4Hr9lcHrc5ZFwc2leEgl4wRY1oimGrwW1yoDZMpN7aUc8ochSXBuMyVaJFAj38hjE823YNdmyOtKaZ8bfUkdZP7iYhxQun-POvGuTQPH8Woi2gBL14G5oNVC4pCLwA4Eykh5dt3507roosqnBMQKebNme3zzH9cHLBigcSjeuIPIfE971yH_VagktsZcR3s37Si6RK3NBuGZhpg"/><span class="font-headline-md text-headline-md tracking-tight text-primary-fixed">NEXUS</span></div><nav class="flex-1 px-md space-y-lg overflow-y-auto" data-active-classes="bg-primary text-on-primary rounded-lg"><div class="space-y-xs"><p class="px-md font-label-caps text-label-caps text-on-secondary-fixed-variant uppercase opacity-60">Operations</p><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="command-center" href="command-center.html"><span class="material-symbols-outlined mr-md">dashboard_customize</span>Command Center</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="live-alert-stream" href="live-alert-stream.html"><span class="material-symbols-outlined mr-md">sensors</span>Live Alert Stream</a><a aria-current="page" class="flex items-center px-md py-sm transition-all bg-primary text-on-primary rounded-lg" data-path="correlation-processing" href="correlation-processing.html"><span class="material-symbols-outlined mr-md">schema</span>Correlation Processing</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="incident-intelligence" href="incident-intelligence.html"><span class="material-symbols-outlined mr-md">psychology</span>Incident Intelligence</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="root-cause-analysis" href="root-cause-analysis.html"><span class="material-symbols-outlined mr-md">troubleshoot</span>Root Cause Analysis</a></div><div class="space-y-xs"><p class="px-md font-label-caps text-label-caps text-on-secondary-fixed-variant uppercase opacity-60">Analysis</p><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="service-topology" href="service-topology.html"><span class="material-symbols-outlined mr-md">hub</span>Service Topology</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="blast-radius" href="blast-radius.html"><span class="material-symbols-outlined mr-md">adjust</span>Blast Radius</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="incident-timeline" href="incident-timeline.html"><span class="material-symbols-outlined mr-md">history_toggle_off</span>Incident Timeline</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="noise-reduction" href="noise-reduction.html"><span class="material-symbols-outlined mr-md">filter_alt_off</span>Noise Reduction</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="incident-history" href="incident-history.html"><span class="material-symbols-outlined mr-md">history</span>Incident History</a></div><div class="space-y-xs"><p class="px-md font-label-caps text-label-caps text-on-secondary-fixed-variant uppercase opacity-60">Configuration</p><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="alert-sources" href="alert-sources.html"><span class="material-symbols-outlined mr-md">input</span>Alert Sources</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="correlation-rules" href="correlation-rules.html"><span class="material-symbols-outlined mr-md">rule</span>Correlation Rules</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="integrations" href="integrations.html"><span class="material-symbols-outlined mr-md">integration_instructions</span>Integrations</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="team-settings" href="team-settings.html"><span class="material-symbols-outlined mr-md">settings</span>Team & Settings</a><a class="flex items-center px-md py-sm rounded text-body-md text-surface-variant hover:bg-white/5 transition-all" data-path="audit-log" href="audit-log.html"><span class="material-symbols-outlined mr-md">receipt_long</span>Audit Log</a></div></nav></aside><div class="pl-72 w-full"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/80 backdrop-blur-xl border-b border-outline-variant z-40 flex items-center justify-between px-lg"><div class="flex items-center gap-md font-body-sm text-body-sm text-on-surface-variant"><span class="opacity-60">Operations</span><span class="material-symbols-outlined text-[14px]">chevron_right</span><span class="font-medium text-primary">Correlation Processing</span></div><div class="flex-1 max-w-xl mx-lg relative"><span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-outline">search</span><input class="w-full bg-surface-container-low border border-outline-variant rounded px-xl py-xs font-mono-code text-mono-code focus:outline-none focus:border-primary" placeholder="Search nodes, incidents, traces..." type="text"/></div><div class="flex items-center gap-md"><div class="flex items-center gap-xs px-sm py-xs bg-surface-container-high rounded-full"><div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div><span class="font-label-caps text-label-caps">System Active</span></div><button onclick="window.location.href='correlation-processing.html';" class="bg-primary text-on-primary px-md py-xs rounded font-label-caps text-label-caps hover:bg-primary-container hover:text-on-primary-container transition-colors">Run Incident Simulation</button><img alt="SRE Avatar" class="w-8 h-8 rounded-full border border-outline-variant" src="https://lh3.googleusercontent.com/aida/AP1WRLvyXmtgn0xIK1OjFFJWVX1rCTNDQHB-rHySWcv_gv7llRRf3Q21uk0gtyMUc1EiEm91pBFHcRRV37ycN5nHUC9MdCLObwv79ETqkpk7dT0U5XS3jueXZKeeWFHcvFuvKWPnSfmoPPcjbpOJz0R3lYi8-Kh7YpgBmIsTVHUZXcwRGnc388wt0aODcQ195HAaTq6aQhIEYa9TklflMUy6wzWx_kMUHU2dSZbIjYxAR8K1IrxUUzvvdJH45A"/></div></header><main class="relative pt-16 min-h-screen bg-surface"><div class="flex flex-col w-full h-full relative overflow-hidden bg-surface">
+<div class="absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/5 via-surface to-surface"></div>
+<div class="relative z-10 flex-1 flex flex-col lg:flex-row h-full">
+<div class="flex-1 p-lg lg:p-xl flex flex-col h-full overflow-y-auto">
+<div class="flex items-center justify-between mb-xl">
+<div>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-xs">Correlation Engine</h1>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                    Live Pipeline • Processing 1,247 events/sec
+                </p>
+</div>
+<div class="flex items-center gap-md">
+<div class="bg-surface-container px-sm py-xs rounded flex flex-col items-end">
+<span class="font-label-caps text-label-caps text-on-surface-variant">P99 Latency</span>
+<span class="font-mono-code text-mono-code text-primary">8.4s</span>
+</div>
+<div class="bg-surface-container px-sm py-xs rounded flex flex-col items-end">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Engine State</span>
+<span class="font-mono-code text-mono-code text-primary">Optimized</span>
+</div>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-center max-w-4xl mx-auto w-full relative">
+<div class="absolute left-1/2 top-0 bottom-0 w-px bg-outline-variant/30 -translate-x-1/2 hidden md:block">
+<div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-primary to-transparent animate-[flow_2s_linear_infinite] opacity-50"></div>
+</div>
+<style>
+                @keyframes flow {
+                    0% { transform: translateY(-100%); }
+                    100% { transform: translateY(800px); }
+                }
+                .node-pulse { animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+                @keyframes pulse-ring {
+                    0% { transform: scale(1); opacity: 0.5; }
+                    100% { transform: scale(1.5); opacity: 0; }
+                }
+            </style>
+<div class="space-y-xl relative">
+<div onclick="window.location.href='live-alert-stream.html';" class="flex flex-col md:flex-row items-center gap-lg group cursor-pointer">
+<div class="w-full md:w-5/12 text-right hidden md:block">
+<h3 class="font-title-sm text-title-sm text-on-surface">Ingestion</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Raw telemetry & alerts</p>
+</div>
+<div class="relative w-16 h-16 shrink-0 flex items-center justify-center">
+<div class="absolute inset-0 rounded-full bg-surface-container-high group-hover:bg-primary-container transition-colors duration-300"></div>
+<div class="absolute inset-0 rounded-full bg-primary/20 node-pulse"></div>
+<span class="material-symbols-outlined text-on-surface group-hover:text-primary z-10 transition-colors">input</span>
+</div>
+<div class="w-full md:w-5/12 flex items-center gap-md">
+<div class="bg-surface-container-high rounded px-sm py-xs font-mono-code text-mono-code text-on-surface">1,247</div>
+<div class="h-px bg-outline-variant/50 flex-1 hidden md:block group-hover:bg-primary/50 transition-colors"></div>
+</div>
+</div>
+<div onclick="window.location.href='live-alert-stream.html';" class="flex flex-col md:flex-row items-center gap-lg group cursor-pointer">
+<div class="w-full md:w-5/12 text-right hidden md:block">
+<h3 class="font-title-sm text-title-sm text-on-surface">Fingerprinting</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Deduplication & normalization</p>
+</div>
+<div class="relative w-16 h-16 shrink-0 flex items-center justify-center">
+<div class="absolute inset-0 rounded-full bg-surface-container-high group-hover:bg-primary-container transition-colors duration-300"></div>
+<span class="material-symbols-outlined text-on-surface group-hover:text-primary z-10 transition-colors">fingerprint</span>
+</div>
+<div class="w-full md:w-5/12 flex items-center gap-md">
+<div class="bg-surface-container-high rounded px-sm py-xs font-mono-code text-mono-code text-on-surface">743</div>
+<div class="h-px bg-outline-variant/50 flex-1 hidden md:block group-hover:bg-primary/50 transition-colors"></div>
+</div>
+</div>
+<div onclick="window.location.href='incident-timeline.html';" class="flex flex-col md:flex-row items-center gap-lg group cursor-pointer">
+<div class="w-full md:w-5/12 text-right hidden md:block">
+<h3 class="font-title-sm text-title-sm text-on-surface">Temporal Correlation</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Time-window grouping</p>
+</div>
+<div class="relative w-16 h-16 shrink-0 flex items-center justify-center">
+<div class="absolute inset-0 rounded-full bg-surface-container-high group-hover:bg-primary-container transition-colors duration-300"></div>
+<span class="material-symbols-outlined text-on-surface group-hover:text-primary z-10 transition-colors">history_toggle_off</span>
+</div>
+<div class="w-full md:w-5/12 flex items-center gap-md">
+<div class="bg-primary/10 text-primary rounded px-sm py-xs font-mono-code text-mono-code">143</div>
+<div class="h-px bg-outline-variant/50 flex-1 hidden md:block group-hover:bg-primary/50 transition-colors"></div>
+</div>
+</div>
+<div onclick="window.location.href='service-topology.html';" class="flex flex-col md:flex-row items-center gap-lg group cursor-pointer">
+<div class="w-full md:w-5/12 text-right hidden md:block">
+<h3 class="font-title-sm text-title-sm text-on-surface">Topology Mapping</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Service dependency verification</p>
+</div>
+<div class="relative w-16 h-16 shrink-0 flex items-center justify-center">
+<div class="absolute inset-0 rounded-full bg-surface-container-high group-hover:bg-primary-container transition-colors duration-300"></div>
+<span class="material-symbols-outlined text-on-surface group-hover:text-primary z-10 transition-colors">hub</span>
+</div>
+<div class="w-full md:w-5/12 flex items-center gap-md">
+<div class="bg-tertiary/10 text-tertiary rounded px-sm py-xs font-mono-code text-mono-code">17</div>
+<div class="h-px bg-outline-variant/50 flex-1 hidden md:block group-hover:bg-primary/50 transition-colors"></div>
+</div>
+</div>
+<div onclick="window.location.href='root-cause-analysis.html';" class="flex flex-col md:flex-row items-center gap-lg group cursor-pointer">
+<div class="w-full md:w-5/12 text-right hidden md:block">
+<h3 class="font-title-sm text-title-sm text-on-surface">Causal Analysis</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Root cause isolation</p>
+</div>
+<div class="relative w-20 h-20 shrink-0 flex items-center justify-center -ml-2 md:ml-0 shadow-lg shadow-primary/20 rounded-full bg-primary text-on-primary">
+<div class="absolute inset-0 rounded-full bg-primary node-pulse shadow-[0_0_20px_rgba(0,97,79,0.4)]"></div>
+<span class="material-symbols-outlined z-10 text-[32px]">troubleshoot</span>
+</div>
+<div class="w-full md:w-5/12 flex items-center gap-md">
+<div class="bg-primary text-on-primary rounded px-md py-sm font-mono-code text-mono-code shadow-md shadow-primary/20">3 Incidents</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-96 bg-surface-container flex flex-col h-full shadow-xl">
+<div class="p-md border-b border-outline-variant/20 flex items-center justify-between">
+<h2 class="font-title-sm text-title-sm text-on-surface">Correlation Logic</h2>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+<div class="p-md flex-1 overflow-y-auto space-y-lg">
+<div class="bg-surface p-md rounded shadow-sm">
+<h4 class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-sm">Active Cluster: INC-8492</h4>
+<div class="space-y-sm">
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5">check_circle</span>
+<div>
+<p class="font-body-md text-body-md text-on-surface">Temporal Match</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">14 events occurred within 500ms window</p>
+</div>
+</div>
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5">check_circle</span>
+<div>
+<p class="font-body-md text-body-md text-on-surface">Topology Match</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Alerts trace to `auth-service` downstream</p>
+</div>
+</div>
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-tertiary text-[18px] mt-0.5">info</span>
+<div>
+<p class="font-body-md text-body-md text-on-surface">Deployment Correlation</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">v2.4.1 deployed 3 mins prior to first alert</p>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-md">Evidence Weighting</h4>
+<div class="space-y-md">
+<div>
+<div class="flex justify-between font-body-sm text-body-sm mb-xs">
+<span class="text-on-surface">Trace Links</span>
+<span class="font-mono-code text-primary">94%</span>
+</div>
+<div class="h-1 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[94%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-body-sm text-body-sm mb-xs">
+<span class="text-on-surface">Temporal Proximity</span>
+<span class="font-mono-code text-primary">82%</span>
+</div>
+<div class="h-1 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary-fixed-dim rounded-full w-[82%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-body-sm text-body-sm mb-xs">
+<span class="text-on-surface">Semantic Similarity</span>
+<span class="font-mono-code text-on-surface-variant">45%</span>
+</div>
+<div class="h-1 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-outline rounded-full w-[45%]"></div>
+</div>
+</div>
+</div>
+</div>
+<button onclick="window.location.href='root-cause-analysis.html';" class="w-full py-sm px-md bg-surface text-on-surface border border-outline-variant rounded font-title-sm text-title-sm hover:bg-surface-variant transition-colors shadow-sm mt-lg">
+                View Full Evidence Graph
+            </button>
+</div>
+</div>
+</div>
+</div></main></div></body></html>
